@@ -1,0 +1,1980 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0163CFD7D498BFEC5C0BC8D9 /* RoomRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F75BBF01B8AEF468188780D /* RoomRecord.swift */; };
+		02C42CF561AE49790291D3D9 /* BlueprintEmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17044F8FA347E59303307976 /* BlueprintEmptyStateView.swift */; };
+		054A3639E790FD5578CA0345 /* DocumentVaultFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4BC5E4E47F81871914AC488 /* DocumentVaultFlowUITests.swift */; };
+		05C6B79FC8169E787366CD09 /* OverviewTodoFeedCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E5E5109D545EC10FB4775A6 /* OverviewTodoFeedCardView.swift */; };
+		071085BAF4A03D4D422050DE /* IDocumentNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 023FE96844FB5BBE777F86A9 /* IDocumentNotificationScheduler.swift */; };
+		07DACF74978D2B8F7834FD89 /* MaintenanceCheckInSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2541BEA03CF459D11410B30C /* MaintenanceCheckInSheetView.swift */; };
+		096E0EB82970E8EE50B240AA /* BlueprintDepreciationChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD0C06CB25D79C341CEE34A /* BlueprintDepreciationChart.swift */; };
+		098F97164A34E81F6B1CD987 /* FileSystemAssetPhotoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EBF8C4E0647E7E24346BF19 /* FileSystemAssetPhotoStore.swift */; };
+		0AEC1AC82DC764A96F5246EE /* TechnicalBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E4913FA5B001EB03E790C3 /* TechnicalBadge.swift */; };
+		0AFEB9B47F623D63E7A75ECF /* BlueprintElevationTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8626AC412A714E5971C401D6 /* BlueprintElevationTokens.swift */; };
+		0B75C4924B7579D1C51F53AE /* RoomHierarchyPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94959DC49D97E37BF54CBB53 /* RoomHierarchyPolicy.swift */; };
+		0BE34E0A1269583D5AC3B1E5 /* MaintenanceTaskState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF2470DDD05996CB2C4C439 /* MaintenanceTaskState.swift */; };
+		0CC57FEE493FF70448F77CF0 /* OverviewShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88B1128BB0634E9A460DB571 /* OverviewShellView.swift */; };
+		0D52FDC12D7B690143629A2F /* DocumentVaultListSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35A493AF07EA137CEE1B205B /* DocumentVaultListSectionView.swift */; };
+		0F7E2186860BF5CAE2173003 /* HouseholdSnapshotProjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29805E652A07D48D21904887 /* HouseholdSnapshotProjector.swift */; };
+		11EE805866C18B088F1FD181 /* SettingsFrameworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3245F2935177D378999DCDC9 /* SettingsFrameworkView.swift */; };
+		13906AD73D65AF7CDA15D71D /* MaintenanceValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A03EAF163D8D69AD60F713 /* MaintenanceValidator.swift */; };
+		13B9845D5DC8D85D15B16550 /* BlueprintSearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 560ADDF150FD2D6F7613DF08 /* BlueprintSearchBar.swift */; };
+		142176C54256F7A636B4650E /* OverviewTrendInsightCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8E372103DD2093CD46E3B22 /* OverviewTrendInsightCardView.swift */; };
+		146CCDA798075F367C87F6CE /* ArchitecturalFrameDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96723D1DE9E6A1039F0C6A67 /* ArchitecturalFrameDecorator.swift */; };
+		15740EA92209A2C1D1C86D62 /* OverviewValuationCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C56B1A111F0ECD88DB7F2B8E /* OverviewValuationCardView.swift */; };
+		1585767E38767928CB47947A /* WarrantyProofPhotoPlateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29A657F0C7334CBE9A8F4B4D /* WarrantyProofPhotoPlateView.swift */; };
+		17954A527E4FA5BA001BBB83 /* WarrantySensoryObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4D15AACF069AE7BFCFB2B8 /* WarrantySensoryObserver.swift */; };
+		19240957A75CD362F2410833 /* BlueprintPDFKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E1B095569F38318F5A2B08 /* BlueprintPDFKitView.swift */; };
+		194CD41FCFEA160733477A6E /* BlueprintSkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E771EEF871D911BE5C7847A /* BlueprintSkeletonView.swift */; };
+		194F5D7CEC5B39D1DB72CB32 /* SwiftDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0C94A991B797D335CB0B8DA /* SwiftDataStack.swift */; };
+		1ADCDF87B681E32B2B903C61 /* IDomainEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8267FC7879ED74C858821E6E /* IDomainEvent.swift */; };
+		1E1F1A0D9B87215DA10F9BA4 /* HearthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF7DE9A0553A1B7C5718BA78 /* HearthApp.swift */; };
+		2198873995EE0C432B5BE79D /* AssetWarrantyPanelCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F430775721EEE93F2179CB /* AssetWarrantyPanelCard.swift */; };
+		21C712968E1986822164C37B /* AppDependencyContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC5ED53C479D5AC14837E70F /* AppDependencyContainer.swift */; };
+		223F3539ED3BE8AF5F553074 /* IMaintenanceRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E04878B090D1EFC61A506BB /* IMaintenanceRepository.swift */; };
+		2250C9AF84192E57189A981B /* MetricReadout.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D6BDC066FED15344C2100D /* MetricReadout.swift */; };
+		25743F2EC62518E2217BE68E /* UserNotificationMaintenanceScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8091BC6588EA4CB6CFD381DB /* UserNotificationMaintenanceScheduler.swift */; };
+		260EF71C9852215088394764 /* SampleHouseholdCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD7ABF4A7ACAAB5A1071C37 /* SampleHouseholdCatalog.swift */; };
+		26AD89A382ED8C36FB137707 /* BlueprintTypographyTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB9C21BF79AFF328E0CF88B0 /* BlueprintTypographyTokens.swift */; };
+		27E46FD6D120926722EA43C2 /* WarrantyRecordEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F70233568B877592B290858 /* WarrantyRecordEntity.swift */; };
+		27F3027427695EB37516DD3B /* BlueprintDemoPhotoGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D13831BAA3840B6DEA3B8C18 /* BlueprintDemoPhotoGenerator.swift */; };
+		28FC3DCA6EF3A6E1B789855C /* MaintenanceTaskEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B9AD203B011B4866D39084 /* MaintenanceTaskEntity.swift */; };
+		291755C33C4B421C48953B72 /* WarrantyTrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF3B46CAC04C319D1FEC2F6F /* WarrantyTrackingService.swift */; };
+		29911EBEBA2DE78E698B56CD /* IHearthCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 580D7F2451875D01A302D36B /* IHearthCommand.swift */; };
+		2AF6952A6AF71F8A90A23B10 /* WarrantyValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09EC7C86D30652C877A3C40F /* WarrantyValidator.swift */; };
+		2C6C1DE6966568865DE8A5B5 /* ValuationExportStudioSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E2AAF644F11562EDA8A2075 /* ValuationExportStudioSheetView.swift */; };
+		30A49ACBBE0E6B46BBD76020 /* IWarrantyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD5FD6EE79F87C1F6A60BC5 /* IWarrantyRepository.swift */; };
+		315661BB7B7D4B6EC59AFD54 /* IViewDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2FDECF7D4B197B83012B616 /* IViewDecorator.swift */; };
+		32390ECA061D049753D847A6 /* WarrantyCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3DBB4C632814B225C213384 /* WarrantyCommands.swift */; };
+		32D69965946D49671FA6D6EF /* IAssetRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC1F8C989D41D13CDBB895EB /* IAssetRepository.swift */; };
+		3400799387561894AA718F05 /* BlueprintStepperField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94A1E6EB50014427DC131643 /* BlueprintStepperField.swift */; };
+		34B949BA7E2C1078EF58664E /* IMaintenanceTemplateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DC8C004D6736BDA4A338FE0 /* IMaintenanceTemplateRepository.swift */; };
+		358696692DFACB1435AD01FB /* MaintenanceRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE62BFC1EE97E9D7B2636719 /* MaintenanceRootView.swift */; };
+		36096AD2EEFD30405C6758A2 /* WarrantyRuleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D286C9FE013A4CD5F3438B8 /* WarrantyRuleEngine.swift */; };
+		364571A0742449C1153DDED1 /* BlueprintRotaryKnob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2A4E79F16DF3816642032F /* BlueprintRotaryKnob.swift */; };
+		37C0C540D7AC4F4290B89C34 /* AssetLifecycleState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05A2AC4E924ED4B1FA0A450B /* AssetLifecycleState.swift */; };
+		39F917EF89B0EC5023852D27 /* BlueprintListCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B8BF237101563E04B647658 /* BlueprintListCell.swift */; };
+		3A491CCE189930EEEA5D874A /* WarrantyPersistenceRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72AEDF28C7C2959A5B68A93A /* WarrantyPersistenceRecord.swift */; };
+		3A920ED98842391E08E1F576 /* MaintenanceTaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8496D3FD9F1264F3E62C3486 /* MaintenanceTaskDetailView.swift */; };
+		3AEA2B2AD0EFA4F5AAB0B7B4 /* RoomSectionCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93CFC77B25E578F04CCCDFC4 /* RoomSectionCardView.swift */; };
+		3BFB4A529CD513973B4E5921 /* DocumentVaultService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C5663B9B797977063DB049 /* DocumentVaultService.swift */; };
+		3FCE4B6ADCEFD3252EAED357 /* UserNotificationWarrantyScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 426C8EFF58B8A46C32457292 /* UserNotificationWarrantyScheduler.swift */; };
+		40570768E5CB488F7770B5A0 /* BlueprintTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6696ABB13B177FAAE00EF865 /* BlueprintTextField.swift */; };
+		40B1EB9E94B427CA2346944B /* BlueprintActionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E66BCFD98976BFCE6CFA7958 /* BlueprintActionSheet.swift */; };
+		4142122AF3E4B95D9CA50F5A /* WarrantyOverviewSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4065E7793B71058303A71A2C /* WarrantyOverviewSectionView.swift */; };
+		416A88446EC502700051AA97 /* DesignSystemAndShellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 236AFAFCBDE307E670349318 /* DesignSystemAndShellTests.swift */; };
+		42AA97D858816A74175A1977 /* ThemeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EE68364AB7C18D98DADBE31 /* ThemeStore.swift */; };
+		44A185447FC74E3D54A6B48B /* AssetCategoryTemplateCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FACFB31AC0193B0167F8E4E /* AssetCategoryTemplateCatalog.swift */; };
+		45DFA5DE7648E0CE60C1FDE6 /* ArchitectureSkeletonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54F219951C5158048B149865 /* ArchitectureSkeletonTests.swift */; };
+		46704330E1E4C98EA14D2946 /* DocumentVaultCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80542A91946853FEF2B6A02E /* DocumentVaultCommands.swift */; };
+		46D93461AADEE581FEB8C370 /* ClockAndIDProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51890D73B17A1A11C585E46A /* ClockAndIDProvider.swift */; };
+		473716D163BB99358A12054A /* IndustrialBlueprintThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6C262926A2950193C5B2C24 /* IndustrialBlueprintThemeFactory.swift */; };
+		4804D2943113262FA0144031 /* AssetLedgerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA11469DA59B73B9F304A018 /* AssetLedgerService.swift */; };
+		484920EFACB156CDB64A2A89 /* ISensoryFeedbackCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A2AECC913FCD7AC4401109 /* ISensoryFeedbackCoordinator.swift */; };
+		490B5CD39323B85C56143846 /* DocumentVaultQueryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE56197B9995A022D9055044 /* DocumentVaultQueryEngine.swift */; };
+		4A845854CD93B902AE73ADA0 /* BlueprintCSVPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88A189E316F7BB98A57040D /* BlueprintCSVPreviewView.swift */; };
+		4ACEE835895815714DDF1CB8 /* BlueprintPullToRefreshScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A3952B857CDA65ABD6F1BEE /* BlueprintPullToRefreshScrollView.swift */; };
+		4CFA78CBE3B5D1AB5A61A094 /* DocumentVaultSensoryObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC39836D3CFFE7AF407BC535 /* DocumentVaultSensoryObserver.swift */; };
+		4E35C0DDEAA18011872BA04E /* WarrantyFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E76656BD0497740C2D5726E /* WarrantyFlowUITests.swift */; };
+		4EC48A8C7E5C3A6D9467C732 /* WarrantyNotificationBannerCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FE44B68A3361C676FE2E8C3 /* WarrantyNotificationBannerCard.swift */; };
+		4FC95D09114FBE5C46D6A340 /* WarrantyEditorSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF32406A471D4C57FD32F431 /* WarrantyEditorSheetView.swift */; };
+		539C5BBCCC620A59A91D998F /* BlueprintProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5983A937D867A6DFCBD44955 /* BlueprintProgressRing.swift */; };
+		542D04D10795574BFDD5C088 /* SwiftDataMaintenanceTemplateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB7D35DEFB8877165B899DC /* SwiftDataMaintenanceTemplateRepository.swift */; };
+		5430A8F27A7C9EC14B65B4D9 /* HearthError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CA9495E83953338E4AB8E45 /* HearthError.swift */; };
+		5456572A7D88C73B97D326D1 /* MaintenanceFeatureModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC190E34AC4889BF45AD23F /* MaintenanceFeatureModule.swift */; };
+		54F42202DB620C5AABDFADDF /* OverviewDistributionInsightCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0A61EADF48E6BC764DF2F0 /* OverviewDistributionInsightCardView.swift */; };
+		5532E0BD5F97DD11C63D9746 /* IDepreciationStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063D47059B629E94F5B247AE /* IDepreciationStrategy.swift */; };
+		574FE466ECB6C1FC947D07C9 /* UserNotificationDocumentScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 974238932C224DD681A1B171 /* UserNotificationDocumentScheduler.swift */; };
+		5814AC42E323EA555175E3D9 /* IMaintenanceNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A484D82EC5468950F78FBC0 /* IMaintenanceNotificationScheduler.swift */; };
+		591E0FCA862B770EE4F16DE2 /* HapticStrategyFamily.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B54132E33CBA0DAB9F35A39 /* HapticStrategyFamily.swift */; };
+		5A1019EC0B29652A29F62467 /* DocumentVaultRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E576C672AD1E3E816104A9 /* DocumentVaultRootView.swift */; };
+		5CCFA9C3884CB7D65BCF84DC /* IDocumentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEF75AFB9822B39FC1B88162 /* IDocumentRepository.swift */; };
+		5FE25C359CCE658BD706E6A1 /* BuiltInThemeFactories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74449661B3EE21619A9B43AB /* BuiltInThemeFactories.swift */; };
+		6640F210552F0E7F6AE6740A /* DocumentVaultValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A8284762A7FF0F40F37322E /* DocumentVaultValidator.swift */; };
+		6647203C97048F3A230AF91C /* AssetLedgerFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8347A637CCF7A2EF5F028E /* AssetLedgerFlowUITests.swift */; };
+		66D27A1161192822FB43AF6F /* DocumentEditorSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69380DDAE6E0A34325D5DA26 /* DocumentEditorSheetView.swift */; };
+		67CD61843574862FDA192850 /* MaintenanceLogEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14C146E9DC9D996387D13A3 /* MaintenanceLogEntity.swift */; };
+		67F49C13D5A39D5933EF47A0 /* IStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86EDF710019A2DD2B16718B2 /* IStateMachine.swift */; };
+		6AF292AF6C1CEC58811840BB /* AssetInventoryCSVExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB612EF43736074F845A1218 /* AssetInventoryCSVExporter.swift */; };
+		6CF1A3D89996CDE80E6C0539 /* MaintenanceTemplateRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 477F89E22C9871EC85A012A5 /* MaintenanceTemplateRecord.swift */; };
+		6DE231D13A5120973C0B14FF /* WarrantyClaimEditorSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97F48583551D0058DB83E2A3 /* WarrantyClaimEditorSheetView.swift */; };
+		6E210D106288DAAEE94BFDA7 /* MaintenanceModuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B366ECA9E4892845E46205 /* MaintenanceModuleTests.swift */; };
+		6EE450DD3B6774399B5700B4 /* BlueprintTransitions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6375B501DB2634CAB311E724 /* BlueprintTransitions.swift */; };
+		6F3490F52EB3D8C190D64EBA /* AssetsFeatureModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC249118772A7B325E26FB1 /* AssetsFeatureModule.swift */; };
+		7051DAB36DB17E1CDC9B2383 /* BlueprintDocumentSampleGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F56CA27ED00A95946D36AFA /* BlueprintDocumentSampleGenerator.swift */; };
+		706408EDDF5DA68CBFC49888 /* DocumentCaptureComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 438AB715236B88738DCF573F /* DocumentCaptureComponents.swift */; };
+		711E665F5AB771DAB68006DB /* IAudioFeedbackPool.swift in Sources */ = {isa = PBXBuildFile; fileRef = E55A24A87840E2412322F6DD /* IAudioFeedbackPool.swift */; };
+		7128B0C4725E9D194ADA20DA /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16597AB960610F7DF3EB36D9 /* OnboardingFlowView.swift */; };
+		714990D5FC361545FEE98992 /* DocumentRecordEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ED4982316BC566D3F66F82C /* DocumentRecordEntity.swift */; };
+		72ED0229A8CBDDA6BD4CFF66 /* WarmPaperGrainDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA09A684B0803BD7B9E571E9 /* WarmPaperGrainDecorator.swift */; };
+		739DC8326E5978F94710E599 /* DesignSystemShowcaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8054B501AC2C64CBD4F01C6F /* DesignSystemShowcaseView.swift */; };
+		76D2C3B30C657C82F63C135C /* WarrantyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06DCEC59A2C29C9AFDA73088 /* WarrantyViewModel.swift */; };
+		78111143EB656263481DC488 /* WarrantyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A4A09A4FAB01FA46F7E10F /* WarrantyDetailView.swift */; };
+		79809F974A87041A7EE5E7BE /* MaintenanceTemplateLibrarySection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B3157CCF4CFC4B06CFC89B1 /* MaintenanceTemplateLibrarySection.swift */; };
+		79E9441DE79E6A30C31F53BC /* BlueprintElevationDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C04466473D64DF38ACF393 /* BlueprintElevationDecorator.swift */; };
+		7ABCE74E06CC780F01A0E50F /* SwiftDataValuationSnapshotRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C13E95614E810FC9470B30C /* SwiftDataValuationSnapshotRepository.swift */; };
+		7B06AC1088FA838AE578C5C0 /* MultiPageDocumentBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD85174929E90ACE1C6F18F /* MultiPageDocumentBrowserView.swift */; };
+		7B45A2C5F6E1831409B715F5 /* AssetLedgerValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E773ADF17F74AC98FAE590A4 /* AssetLedgerValidator.swift */; };
+		7CD6C1848DCCDA2AE7157070 /* BlueprintFormInputs.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2149199421C1B17A6ADF16F /* BlueprintFormInputs.swift */; };
+		7D0E93B7DDEE5AC0F2B09FF0 /* OverviewHealthCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F0507C32777F395099AA9 /* OverviewHealthCardView.swift */; };
+		80A8F45EB5B26ACA71827310 /* TactileActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97EC8E8C5BB339216A044714 /* TactileActionButton.swift */; };
+		812E851EA2558A40212BE345 /* WarrantyOverviewPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B72030E31D896617A7BDFF /* WarrantyOverviewPageView.swift */; };
+		821AC855D4801C4AD65D5490 /* AssetPhotoPlateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F5DADA73A7F0891C004E610 /* AssetPhotoPlateView.swift */; };
+		82CA3672622AE28E4DD0F2D3 /* AssetValuationSummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081A59E16FC5379A66EEC65D /* AssetValuationSummaryCard.swift */; };
+		82EB3D61AB9E3DCE5273A1FB /* DomainEventBus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F7C024171A595141D0DB89 /* DomainEventBus.swift */; };
+		82F8B72F97C71D6BDB086D31 /* BlueprintBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2348E09C7DF867C5DFC3FEE /* BlueprintBanner.swift */; };
+		857D05A60F982E4EEE9B86AE /* BlueprintIconographyTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5477FA6BB095AC97E2A16E0 /* BlueprintIconographyTokens.swift */; };
+		86F25D3A1ACFBA09CD621E3D /* OverviewEventRefreshObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0AA98154741D7AF803A799F /* OverviewEventRefreshObserver.swift */; };
+		87D3F2D21C835B2BAF7B9BDE /* SwiftDataRoomRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75B7C53E68EF056BE90B494 /* SwiftDataRoomRepository.swift */; };
+		8EE1D802C783830A8C956C41 /* AppBootstrapState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7D31DAAB0FA9674CC4EE218 /* AppBootstrapState.swift */; };
+		8F2A25B0185AEE3FFAB5FB9D /* AssetEditorSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F5238AE3B5CD1E3A4983506 /* AssetEditorSheetView.swift */; };
+		90F3754778CF26C6186959D9 /* IHapticFeedbackStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 167BCB0C26C677F3444E3155 /* IHapticFeedbackStrategy.swift */; };
+		920517B43D689C78062DD5A8 /* AssetLedgerFilterBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE52E69A35DDB3F1D8E71CF /* AssetLedgerFilterBarView.swift */; };
+		9285809482B82EECA10573AA /* RoomEditorSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F76635E17C212916415DFF2 /* RoomEditorSheetView.swift */; };
+		935EBF40BC4E1F0BAD236DE2 /* OverviewDashboardModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2EC6459CACF6DB0975EBCF /* OverviewDashboardModels.swift */; };
+		94ACBFC82A5E16BDCB1078EF /* BlueprintGridDecorator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7993E8BAFC250C91EEE5745C /* BlueprintGridDecorator.swift */; };
+		9531BC6BECEFD7484BAAD72F /* MaintenanceTaskRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFC57B09E5D6039E66A959A1 /* MaintenanceTaskRecord.swift */; };
+		966EF1DF1A0BA657EDEF5D1F /* AssetRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33F4B3B87E27D01747053DE /* AssetRecord.swift */; };
+		96C7985DDFDB043732BF62E7 /* WarrantyModuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062205125AD1FC338B5F292F /* WarrantyModuleTests.swift */; };
+		975579197CFCE9F1E300D8FC /* IosHapticFeedbackStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C205936CC5CFFE8C2D09EBD1 /* IosHapticFeedbackStrategy.swift */; };
+		97F001A341FC590D7F007EC8 /* MaintenanceLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F400E8DBD981B6BB773F6BEF /* MaintenanceLogRecord.swift */; };
+		99E7EAEE386F3A7ED50BB8C3 /* BlueprintChartPrimitives.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3CDC1DE6D73D119A2FCE1A0 /* BlueprintChartPrimitives.swift */; };
+		9C0F36E50106D7BAE1B97A63 /* AssetEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D8729693A8EC9F5556ECCD9 /* AssetEntity.swift */; };
+		9D75469A388F4663C0A289B1 /* MaintenancePlanService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B9CEA3E6503B92B47594E16 /* MaintenancePlanService.swift */; };
+		9DA398575C28E0CA4A928A1B /* OverviewFeatureModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FE855325156BBA91F3CA48C /* OverviewFeatureModule.swift */; };
+		9EC1DE1103D673A3B6DDCF5C /* MaintenanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3610C21E941468D081C98A1 /* MaintenanceViewModel.swift */; };
+		9EDDDCF1433414633D7BE575 /* BlueprintAreaTrendChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = A986112CC32EB066FC3FBA2D /* BlueprintAreaTrendChart.swift */; };
+		9F6626403862B36E99F9EC9A /* IAssetPhotoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D95FEECDF89DF58B738A03 /* IAssetPhotoStore.swift */; };
+		A01D5D0ADA26041FD3DDFEFE /* BlueprintToggleSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 060FE6444264A3FED48BE892 /* BlueprintToggleSwitch.swift */; };
+		A0F07D3DA126D56FC46041CA /* MaintenanceCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E34F77C83D7017225962C41 /* MaintenanceCommands.swift */; };
+		A11FFABCB828F3649D623EA6 /* AssetsLedgerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D90F8476329F3CAA5541CE2 /* AssetsLedgerTests.swift */; };
+		A134610FB0D7EAF12EFF7904 /* PersistenceRecordMappers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 766FFD79F77943B2B0D35017 /* PersistenceRecordMappers.swift */; };
+		A3A95F7CF42774128575DC6C /* SensoryCoordinatorHapticAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AA42327614043FC883B7BE5 /* SensoryCoordinatorHapticAdapter.swift */; };
+		A4CECEAC5EAF26BA51AE3C29 /* SwiftDataAssetRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD5EA6CA52147D09A45BF7B2 /* SwiftDataAssetRepository.swift */; };
+		A4D7311159FE30DA2E30F302 /* IDocumentBinaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CC443DDB4D69CBDB50D6186 /* IDocumentBinaryStore.swift */; };
+		A51A19439A4E62A6F4D8865D /* WarrantyRuleManagerSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFB4B22CA0CC5861C7B19C1B /* WarrantyRuleManagerSheetView.swift */; };
+		A608197FE1E90D3AA4980AFC /* ValuationAndExportFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0E83C88C049FDA148EFC248 /* ValuationAndExportFlowUITests.swift */; };
+		A63C5B03C9AE821876D622A3 /* HearthDeepLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95F61BBC4694F0A988004C9F /* HearthDeepLink.swift */; };
+		A662E345A18704DC994AA815 /* IWarrantyNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9C0DDFCC3AE9AF8C103264 /* IWarrantyNotificationScheduler.swift */; };
+		A6940389785F7CB080EDC166 /* AssetDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F05ED82FC29CD1603C285EF /* AssetDetailView.swift */; };
+		A7A9666FBA7C351B772E96A4 /* ThemeEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B7DD89BADEDDEAB95BFA89 /* ThemeEnvironment.swift */; };
+		A8B5B394FA6B5284DBE9197E /* HouseholdValuationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A141A98073B3F3BC314AFF59 /* HouseholdValuationEngine.swift */; };
+		A9437EE5283D3AFE1421FB7C /* BlueprintThemeRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E89D21A22C982370F8FBB18 /* BlueprintThemeRegistry.swift */; };
+		A9AFBDA562459CCFC0DB483D /* MaintenanceTemplateEditorSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15D1DC88C7DE241FFB77E05D /* MaintenanceTemplateEditorSheetView.swift */; };
+		AA830ABD3F07123D07162708 /* BlueprintStackedBarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB33B6359FBCA4C8C01AFACD /* BlueprintStackedBarChart.swift */; };
+		AE4C9EF862166D2ADF19B4B6 /* SwiftDataMaintenanceRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49ADB868512C315522F6970A /* SwiftDataMaintenanceRepository.swift */; };
+		AE5550E18C30EA99C41841F9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 86F5E4F88FD8EE1408D5A6C4 /* Assets.xcassets */; };
+		AFDF0CE7B7E7420FE85EE355 /* AssetPhotoReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFF7A983F36C972723F71AD /* AssetPhotoReference.swift */; };
+		B2D30FAC440E61478419B04C /* SwiftDataDocumentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC33ADF6EA567415B58B5B20 /* SwiftDataDocumentRepository.swift */; };
+		B433598769A2C9A17317CC35 /* AssetLedgerCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = C910E22B9F4DBEC7F0812229 /* AssetLedgerCommands.swift */; };
+		B4EFCAC45EC2F182AC127B1D /* BlueprintCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A54293ED8E61F878134723 /* BlueprintCard.swift */; };
+		B60F7244E95C56CA7F6FB332 /* ValuationAndExportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9092BE092C150DCAB46A4976 /* ValuationAndExportTests.swift */; };
+		B7E3DECC3A54F4A0FBC381C5 /* AssetLedgerSensoryObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DFC58FBE5158D9B9A843AD3 /* AssetLedgerSensoryObserver.swift */; };
+		B86C239167DDBFAEB936E42F /* BlueprintConcentricHealthRings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D5BA31B8FA7DE0269F5A79D /* BlueprintConcentricHealthRings.swift */; };
+		B87B26ACFB8F77A1BD536145 /* OverviewEmptyOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B7FF3E3F53270823AF9BC4 /* OverviewEmptyOnboardingView.swift */; };
+		B8FE39FB89C58F66B53EAA59 /* MechanicalWaveformSynthesizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE638406A45666CAF6832784 /* MechanicalWaveformSynthesizer.swift */; };
+		B934F966783656955CF8B1D0 /* BlueprintColorTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBDB1C69DBE7609C05B92678 /* BlueprintColorTokens.swift */; };
+		B9793480FFFBAE5D9B08E56E /* GlobalSearchFrameworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F3EDDE543274BE2E7EB0F1F /* GlobalSearchFrameworkView.swift */; };
+		BABC0B6CCC602E3719DCEC32 /* MaintenanceScheduleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A6A482C98B833E14989D5A /* MaintenanceScheduleEngine.swift */; };
+		BC3DEFECEF5F797CE285F007 /* AssetLedgerQueryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7928BE989796F8963A58F1AF /* AssetLedgerQueryEngine.swift */; };
+		BC4EE645F10D8E9D6207D681 /* AssetsLedgerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24BFC7EC0A9B1254B8DE885 /* AssetsLedgerViewModel.swift */; };
+		BD9591BE04530A6BF2C06027 /* BlueprintPageHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 240AAE29F0E57D571C69BC6D /* BlueprintPageHeader.swift */; };
+		BE3B01A1C44FEC4F30F0C686 /* MaintenanceNotificationBannerCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B57B768E10D1CA061A450AE /* MaintenanceNotificationBannerCard.swift */; };
+		BED73A60EC622A9DD8CF7E01 /* BlueprintMotionTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE65032165C2DCCA793CB503 /* BlueprintMotionTokens.swift */; };
+		C00A4F64867BC6D73F7D9241 /* WarrantyCoverageState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE93A29AFBB2AA81B868EAE /* WarrantyCoverageState.swift */; };
+		C024F322F7FEF56DB468AFF5 /* GlobalSearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93644B6F53B7BE4A7DA4A4BA /* GlobalSearchEngine.swift */; };
+		C0E44B17F827F2DC793929A7 /* RootShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4995173E743801D5E2EB38BF /* RootShellView.swift */; };
+		C16DE098B03F65E71822C9D5 /* BlueprintDonutDistributionChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 175603EBB02921E134DC5FEB /* BlueprintDonutDistributionChart.swift */; };
+		C1E697D4A0CEB102020160AD /* IMaintenanceRecurrenceStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F433D936684FE215DF27D9 /* IMaintenanceRecurrenceStrategy.swift */; };
+		C2076570629B35F8321D5F0F /* BlueprintTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D23E629EE8A6BAFAEA4BE167 /* BlueprintTabBar.swift */; };
+		C254A4887F76842E8B8AE2E5 /* BlueprintReportExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 860ADC65BAD27DA71411A663 /* BlueprintReportExporter.swift */; };
+		C296CDEF931B3B0A5F53B01E /* BlueprintErrorStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B871643395631AB497E885A /* BlueprintErrorStateView.swift */; };
+		C37BE9775BFD74690655FD9B /* MaintenanceTemplateEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20546A8340EC50A940FB0A00 /* MaintenanceTemplateEntity.swift */; };
+		C441C6D4F0E5FE7CAD152676 /* OverviewDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B57DA096F9AEC4DAD4601E /* OverviewDashboardViewModel.swift */; };
+		C60698C524D30D71E79A59C1 /* IBlueprintThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA043C48FCF11521AE1C9236 /* IBlueprintThemeFactory.swift */; };
+		C6E142C0947434667421920F /* DocumentVaultViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2398D0B90ADAFD80B90CF606 /* DocumentVaultViewModel.swift */; };
+		C6FDA2392F5F157CCBB8AE9E /* BlueprintSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8919EA7CBC505A091F2144 /* BlueprintSlider.swift */; };
+		C9523D4FD6BDA3C73E322623 /* FeatureModuleRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F71B5DE6D8D702D9BC07D1 /* FeatureModuleRegistry.swift */; };
+		CB7E58F0A796D394C43790B6 /* RoomManagerSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64074D005A240F70790C3FF2 /* RoomManagerSheetView.swift */; };
+		CB8C120DF197382AC6D49E2C /* IValuationPolicyStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = F98F4CC597CF53E21AF133E6 /* IValuationPolicyStrategy.swift */; };
+		CC9EB17C1B0CC59A653F8D20 /* LowLatencySynthesizedAudioPool.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DB6B7B6DD2D5A6A0BA1557 /* LowLatencySynthesizedAudioPool.swift */; };
+		CD8431778A6844079DBCEBF6 /* ValuationExportWorkflowState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D56727549B8BA2CD76617405 /* ValuationExportWorkflowState.swift */; };
+		CE23F9F97D0915A5D8430B1B /* MaintenanceFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DFB00368FB818FB97D6C58B /* MaintenanceFlowUITests.swift */; };
+		CE65D3CFEC033DD11C8D9710 /* ValuationSnapshotEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A689BB8257A34B457CE074C /* ValuationSnapshotEntity.swift */; };
+		D2DDCF35616826AECD297221 /* BlueprintDialog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5851B8BF6020F135F74E135 /* BlueprintDialog.swift */; };
+		D3B0324102FB0B650C639292 /* BlueprintSpacingTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DF1A0D67B00E4F3F25CF34 /* BlueprintSpacingTokens.swift */; };
+		D401F5150A23A1D36EFBEDBD /* OverviewExpenseInsightCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 875284CE76E86942DE58EE8C /* OverviewExpenseInsightCardView.swift */; };
+		D5282C8533DA5F7E0CB95522 /* AssetValuationSummaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06DF20B80387891A8E50894D /* AssetValuationSummaryService.swift */; };
+		D56A8850BB6F2C1128DE8879 /* DocumentVaultAndValuationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B250BAD9CD7790E81567D3D0 /* DocumentVaultAndValuationTests.swift */; };
+		D5CF0BFCEC9E8DC4F4823434 /* MonetaryAmount.swift in Sources */ = {isa = PBXBuildFile; fileRef = B42042045B06DC1F8A1008FB /* MonetaryAmount.swift */; };
+		D749A26F39B851E759BC7038 /* ValuationExportStudioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30808E9CC2F4D67E5DEC19D /* ValuationExportStudioViewModel.swift */; };
+		D85A3F1BE6E9D4049B349E33 /* ValuationSnapshotRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 960A828DCB08C331E405D068 /* ValuationSnapshotRecord.swift */; };
+		D98DA65AEC64F4814879573E /* AssetValuationExportSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9A1B6DA2B50B6312A9332DC /* AssetValuationExportSectionView.swift */; };
+		DA0B2F0E4BABA4C0C4C0A914 /* DocumentPersistenceRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C3E5AA866BB7AFCF60AB02 /* DocumentPersistenceRecord.swift */; };
+		DB0555DDFEEAA890B8439724 /* FileSystemDocumentBinaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 435DF1C62DB6810E75CC90DB /* FileSystemDocumentBinaryStore.swift */; };
+		DC2C0287E2C0A6CBBECB8351 /* WarrantyBatchRegisterSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D3A717C8334ACFF80D3DF3F /* WarrantyBatchRegisterSheetView.swift */; };
+		DCD561393464DFFEAE67105A /* IValuationSnapshotRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F82D68F13D1E506C3A95E06 /* IValuationSnapshotRepository.swift */; };
+		DCFC936F1DB70930872C1030 /* MaintenanceRescheduleSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF648831F087952476939FDA /* MaintenanceRescheduleSheetView.swift */; };
+		DD73799DD91E266C4280B329 /* SampleDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 094F76A16AEE0DC7F15919BA /* SampleDataSeeder.swift */; };
+		DEE00248BAB8CBD3806B8CE9 /* HearthDomainEvents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F241B96A6944986561CC677 /* HearthDomainEvents.swift */; };
+		E0A7CA5759B0978AF305A506 /* BlueprintTagChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0752C5EAE85209F748EA91F7 /* BlueprintTagChip.swift */; };
+		E20CE82C1B65B8ED9F290C9D /* BlueprintToast.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F9E6BA40A3F65A9860CCB8 /* BlueprintToast.swift */; };
+		E294233E154B038DA0D6BE18 /* AssetsLedgerRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57C9FA453A8A21DD32E39DD3 /* AssetsLedgerRootView.swift */; };
+		E4E528F9F241A49E6D9E038C /* SwiftDataWarrantyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED6596E3BDE098660FFD98F /* SwiftDataWarrantyRepository.swift */; };
+		E6231C59CEB9FCA63F93C116 /* OverviewQueryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F577E2A12E68FC441159AFF /* OverviewQueryService.swift */; };
+		EA1626B8BDCC37FC256FD834 /* CommandDispatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A170BB1B644F41B676590A89 /* CommandDispatcher.swift */; };
+		EA3E2381995DE3FFD6AA204E /* ValuationTrendChartCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760004D0A51428D7C1944E7A /* ValuationTrendChartCard.swift */; };
+		EA822ED03CD15B3973C8F96D /* WarrantySummaryDashboardCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5CFABC6ACC7A525E3E83E57 /* WarrantySummaryDashboardCard.swift */; };
+		EB274BC46E8FBB625543C471 /* BuiltInMaintenanceTemplateCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7D88BE2FBB321EADA927D8C /* BuiltInMaintenanceTemplateCatalog.swift */; };
+		EB65BE970F554F05FF547737 /* MaintenanceBlueprintCalendarCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B66D2BD98B94ADA378A2C2D /* MaintenanceBlueprintCalendarCard.swift */; };
+		EE329C04EC8AC8E3AE18E24A /* MaintenanceQueryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 067E41707502AA1DE1DF7F6B /* MaintenanceQueryEngine.swift */; };
+		EF2ED7E05E4F6AE7AF43A077 /* OverviewDashboardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BE4F9F2A8C6141B792B8310 /* OverviewDashboardTests.swift */; };
+		EFE717454951B1D80416A201 /* AppExperienceState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3092C660F39D44029D407F9 /* AppExperienceState.swift */; };
+		F0D9FDFFAC17618D4E0D2405 /* DocumentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2943065329B3D8D8A773B097 /* DocumentDetailView.swift */; };
+		F1163DF6DEB90B7135A419F6 /* OverviewQueryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D01F18D9797FCBAC9D518F78 /* OverviewQueryEngine.swift */; };
+		F116759516891A5537424D0D /* MaintenancePlanEditorSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78EC24495A40AD46D75A341A /* MaintenancePlanEditorSheetView.swift */; };
+		F1F85EB1FD0C92B0BA1D7F17 /* WarrantyQueryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ADB5FAF3BBAD8B3A4BE6803 /* WarrantyQueryEngine.swift */; };
+		F5A325D03AF202155559E2AF /* BlueprintSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 425127650621207131B0772B /* BlueprintSegmentedControl.swift */; };
+		F718FDA475B490F062EBAAE4 /* ValuationSnapshotService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 352B581420171CFD94E2A86B /* ValuationSnapshotService.swift */; };
+		F83557678E1D9AC1D80720E8 /* IRoomRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6AE8519ECA4835B73454521 /* IRoomRepository.swift */; };
+		FC98FE5F82316EBE0EB4FF1B /* OverviewDashboardFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 404DC1EC4EADF1836BAD9FF0 /* OverviewDashboardFlowUITests.swift */; };
+		FD7E8A70D9B0DE5EFB40F793 /* MaintenanceSensoryObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C8490853F273EB0CD26DC49 /* MaintenanceSensoryObserver.swift */; };
+		FED8EEC824DA64E0805F6C62 /* IWarrantyEvaluationStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD4A2B84CAEB7E160F54B365 /* IWarrantyEvaluationStrategy.swift */; };
+		FF6F7A67C85B1D31331D5800 /* RoomEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A7F76B3BC475D656223A6A7 /* RoomEntity.swift */; };
+		FFFF4B34E8DAF5E52512AECB /* ProfileFeatureModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = E53287E02227AF07213D020B /* ProfileFeatureModule.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5A2AE6BA8EC7F55E265EA1DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 74F50A572083448637AD5668 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ABA944F29E0E685433BF1BB9;
+			remoteInfo = Hearth;
+		};
+		E2210246BE19180541DD01B1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 74F50A572083448637AD5668 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ABA944F29E0E685433BF1BB9;
+			remoteInfo = Hearth;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00E1B095569F38318F5A2B08 /* BlueprintPDFKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintPDFKitView.swift; sourceTree = "<group>"; };
+		023FE96844FB5BBE777F86A9 /* IDocumentNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDocumentNotificationScheduler.swift; sourceTree = "<group>"; };
+		05A2AC4E924ED4B1FA0A450B /* AssetLifecycleState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLifecycleState.swift; sourceTree = "<group>"; };
+		060FE6444264A3FED48BE892 /* BlueprintToggleSwitch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintToggleSwitch.swift; sourceTree = "<group>"; };
+		062205125AD1FC338B5F292F /* WarrantyModuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyModuleTests.swift; sourceTree = "<group>"; };
+		063D47059B629E94F5B247AE /* IDepreciationStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDepreciationStrategy.swift; sourceTree = "<group>"; };
+		067E41707502AA1DE1DF7F6B /* MaintenanceQueryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceQueryEngine.swift; sourceTree = "<group>"; };
+		06D95FEECDF89DF58B738A03 /* IAssetPhotoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAssetPhotoStore.swift; sourceTree = "<group>"; };
+		06DCEC59A2C29C9AFDA73088 /* WarrantyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyViewModel.swift; sourceTree = "<group>"; };
+		06DF20B80387891A8E50894D /* AssetValuationSummaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetValuationSummaryService.swift; sourceTree = "<group>"; };
+		0752C5EAE85209F748EA91F7 /* BlueprintTagChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintTagChip.swift; sourceTree = "<group>"; };
+		081A59E16FC5379A66EEC65D /* AssetValuationSummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetValuationSummaryCard.swift; sourceTree = "<group>"; };
+		08C04466473D64DF38ACF393 /* BlueprintElevationDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintElevationDecorator.swift; sourceTree = "<group>"; };
+		094F76A16AEE0DC7F15919BA /* SampleDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataSeeder.swift; sourceTree = "<group>"; };
+		09EC7C86D30652C877A3C40F /* WarrantyValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyValidator.swift; sourceTree = "<group>"; };
+		0BD85174929E90ACE1C6F18F /* MultiPageDocumentBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiPageDocumentBrowserView.swift; sourceTree = "<group>"; };
+		0C8490853F273EB0CD26DC49 /* MaintenanceSensoryObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceSensoryObserver.swift; sourceTree = "<group>"; };
+		0D8347A637CCF7A2EF5F028E /* AssetLedgerFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLedgerFlowUITests.swift; sourceTree = "<group>"; };
+		0F70233568B877592B290858 /* WarrantyRecordEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyRecordEntity.swift; sourceTree = "<group>"; };
+		15D1DC88C7DE241FFB77E05D /* MaintenanceTemplateEditorSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTemplateEditorSheetView.swift; sourceTree = "<group>"; };
+		16597AB960610F7DF3EB36D9 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		167BCB0C26C677F3444E3155 /* IHapticFeedbackStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IHapticFeedbackStrategy.swift; sourceTree = "<group>"; };
+		17044F8FA347E59303307976 /* BlueprintEmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintEmptyStateView.swift; sourceTree = "<group>"; };
+		175603EBB02921E134DC5FEB /* BlueprintDonutDistributionChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintDonutDistributionChart.swift; sourceTree = "<group>"; };
+		17F433D936684FE215DF27D9 /* IMaintenanceRecurrenceStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMaintenanceRecurrenceStrategy.swift; sourceTree = "<group>"; };
+		18F71B5DE6D8D702D9BC07D1 /* FeatureModuleRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureModuleRegistry.swift; sourceTree = "<group>"; };
+		1B2EC6459CACF6DB0975EBCF /* OverviewDashboardModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewDashboardModels.swift; sourceTree = "<group>"; };
+		1B54132E33CBA0DAB9F35A39 /* HapticStrategyFamily.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticStrategyFamily.swift; sourceTree = "<group>"; };
+		1EBF8C4E0647E7E24346BF19 /* FileSystemAssetPhotoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSystemAssetPhotoStore.swift; sourceTree = "<group>"; };
+		1EFF7A983F36C972723F71AD /* AssetPhotoReference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetPhotoReference.swift; sourceTree = "<group>"; };
+		1FA22AE6784F6DD9D8F34933 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		20546A8340EC50A940FB0A00 /* MaintenanceTemplateEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTemplateEntity.swift; sourceTree = "<group>"; };
+		21DF1A0D67B00E4F3F25CF34 /* BlueprintSpacingTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintSpacingTokens.swift; sourceTree = "<group>"; };
+		22C5663B9B797977063DB049 /* DocumentVaultService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultService.swift; sourceTree = "<group>"; };
+		236AFAFCBDE307E670349318 /* DesignSystemAndShellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystemAndShellTests.swift; sourceTree = "<group>"; };
+		2398D0B90ADAFD80B90CF606 /* DocumentVaultViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultViewModel.swift; sourceTree = "<group>"; };
+		23E576C672AD1E3E816104A9 /* DocumentVaultRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultRootView.swift; sourceTree = "<group>"; };
+		240AAE29F0E57D571C69BC6D /* BlueprintPageHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintPageHeader.swift; sourceTree = "<group>"; };
+		2541BEA03CF459D11410B30C /* MaintenanceCheckInSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceCheckInSheetView.swift; sourceTree = "<group>"; };
+		27B9AD203B011B4866D39084 /* MaintenanceTaskEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTaskEntity.swift; sourceTree = "<group>"; };
+		2943065329B3D8D8A773B097 /* DocumentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailView.swift; sourceTree = "<group>"; };
+		29805E652A07D48D21904887 /* HouseholdSnapshotProjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseholdSnapshotProjector.swift; sourceTree = "<group>"; };
+		29A657F0C7334CBE9A8F4B4D /* WarrantyProofPhotoPlateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyProofPhotoPlateView.swift; sourceTree = "<group>"; };
+		2A484D82EC5468950F78FBC0 /* IMaintenanceNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMaintenanceNotificationScheduler.swift; sourceTree = "<group>"; };
+		2A8284762A7FF0F40F37322E /* DocumentVaultValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultValidator.swift; sourceTree = "<group>"; };
+		2AA42327614043FC883B7BE5 /* SensoryCoordinatorHapticAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensoryCoordinatorHapticAdapter.swift; sourceTree = "<group>"; };
+		2ADB5FAF3BBAD8B3A4BE6803 /* WarrantyQueryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyQueryEngine.swift; sourceTree = "<group>"; };
+		2B57B768E10D1CA061A450AE /* MaintenanceNotificationBannerCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceNotificationBannerCard.swift; sourceTree = "<group>"; };
+		2C9C0DDFCC3AE9AF8C103264 /* IWarrantyNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IWarrantyNotificationScheduler.swift; sourceTree = "<group>"; };
+		2D3A717C8334ACFF80D3DF3F /* WarrantyBatchRegisterSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyBatchRegisterSheetView.swift; sourceTree = "<group>"; };
+		2D90F8476329F3CAA5541CE2 /* AssetsLedgerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetsLedgerTests.swift; sourceTree = "<group>"; };
+		2E76656BD0497740C2D5726E /* WarrantyFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyFlowUITests.swift; sourceTree = "<group>"; };
+		2F241B96A6944986561CC677 /* HearthDomainEvents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthDomainEvents.swift; sourceTree = "<group>"; };
+		2F5DADA73A7F0891C004E610 /* AssetPhotoPlateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetPhotoPlateView.swift; sourceTree = "<group>"; };
+		3245F2935177D378999DCDC9 /* SettingsFrameworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsFrameworkView.swift; sourceTree = "<group>"; };
+		33B7FF3E3F53270823AF9BC4 /* OverviewEmptyOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewEmptyOnboardingView.swift; sourceTree = "<group>"; };
+		352B581420171CFD94E2A86B /* ValuationSnapshotService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationSnapshotService.swift; sourceTree = "<group>"; };
+		35A493AF07EA137CEE1B205B /* DocumentVaultListSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultListSectionView.swift; sourceTree = "<group>"; };
+		390F0507C32777F395099AA9 /* OverviewHealthCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewHealthCardView.swift; sourceTree = "<group>"; };
+		3B8BF237101563E04B647658 /* BlueprintListCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintListCell.swift; sourceTree = "<group>"; };
+		3BD5FD6EE79F87C1F6A60BC5 /* IWarrantyRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IWarrantyRepository.swift; sourceTree = "<group>"; };
+		3CA9495E83953338E4AB8E45 /* HearthError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthError.swift; sourceTree = "<group>"; };
+		3D286C9FE013A4CD5F3438B8 /* WarrantyRuleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyRuleEngine.swift; sourceTree = "<group>"; };
+		3DFC58FBE5158D9B9A843AD3 /* AssetLedgerSensoryObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLedgerSensoryObserver.swift; sourceTree = "<group>"; };
+		3E2AAF644F11562EDA8A2075 /* ValuationExportStudioSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationExportStudioSheetView.swift; sourceTree = "<group>"; };
+		3F05ED82FC29CD1603C285EF /* AssetDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetDetailView.swift; sourceTree = "<group>"; };
+		3F76635E17C212916415DFF2 /* RoomEditorSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomEditorSheetView.swift; sourceTree = "<group>"; };
+		404DC1EC4EADF1836BAD9FF0 /* OverviewDashboardFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewDashboardFlowUITests.swift; sourceTree = "<group>"; };
+		4065E7793B71058303A71A2C /* WarrantyOverviewSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyOverviewSectionView.swift; sourceTree = "<group>"; };
+		41A54293ED8E61F878134723 /* BlueprintCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintCard.swift; sourceTree = "<group>"; };
+		425127650621207131B0772B /* BlueprintSegmentedControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintSegmentedControl.swift; sourceTree = "<group>"; };
+		426C8EFF58B8A46C32457292 /* UserNotificationWarrantyScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationWarrantyScheduler.swift; sourceTree = "<group>"; };
+		435DF1C62DB6810E75CC90DB /* FileSystemDocumentBinaryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSystemDocumentBinaryStore.swift; sourceTree = "<group>"; };
+		438AB715236B88738DCF573F /* DocumentCaptureComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentCaptureComponents.swift; sourceTree = "<group>"; };
+		477F89E22C9871EC85A012A5 /* MaintenanceTemplateRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTemplateRecord.swift; sourceTree = "<group>"; };
+		4995173E743801D5E2EB38BF /* RootShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootShellView.swift; sourceTree = "<group>"; };
+		49ADB868512C315522F6970A /* SwiftDataMaintenanceRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataMaintenanceRepository.swift; sourceTree = "<group>"; };
+		49B57DA096F9AEC4DAD4601E /* OverviewDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewDashboardViewModel.swift; sourceTree = "<group>"; };
+		4C13E95614E810FC9470B30C /* SwiftDataValuationSnapshotRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataValuationSnapshotRepository.swift; sourceTree = "<group>"; };
+		4DFB00368FB818FB97D6C58B /* MaintenanceFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceFlowUITests.swift; sourceTree = "<group>"; };
+		4EE68364AB7C18D98DADBE31 /* ThemeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeStore.swift; sourceTree = "<group>"; };
+		4F577E2A12E68FC441159AFF /* OverviewQueryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewQueryService.swift; sourceTree = "<group>"; };
+		4F82D68F13D1E506C3A95E06 /* IValuationSnapshotRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IValuationSnapshotRepository.swift; sourceTree = "<group>"; };
+		51890D73B17A1A11C585E46A /* ClockAndIDProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockAndIDProvider.swift; sourceTree = "<group>"; };
+		52C3E5AA866BB7AFCF60AB02 /* DocumentPersistenceRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPersistenceRecord.swift; sourceTree = "<group>"; };
+		54F219951C5158048B149865 /* ArchitectureSkeletonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchitectureSkeletonTests.swift; sourceTree = "<group>"; };
+		560ADDF150FD2D6F7613DF08 /* BlueprintSearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintSearchBar.swift; sourceTree = "<group>"; };
+		57C9FA453A8A21DD32E39DD3 /* AssetsLedgerRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetsLedgerRootView.swift; sourceTree = "<group>"; };
+		580D7F2451875D01A302D36B /* IHearthCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IHearthCommand.swift; sourceTree = "<group>"; };
+		5983A937D867A6DFCBD44955 /* BlueprintProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintProgressRing.swift; sourceTree = "<group>"; };
+		5A3952B857CDA65ABD6F1BEE /* BlueprintPullToRefreshScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintPullToRefreshScrollView.swift; sourceTree = "<group>"; };
+		5B2A4E79F16DF3816642032F /* BlueprintRotaryKnob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintRotaryKnob.swift; sourceTree = "<group>"; };
+		5DC8C004D6736BDA4A338FE0 /* IMaintenanceTemplateRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMaintenanceTemplateRepository.swift; sourceTree = "<group>"; };
+		5E04878B090D1EFC61A506BB /* IMaintenanceRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMaintenanceRepository.swift; sourceTree = "<group>"; };
+		5E34F77C83D7017225962C41 /* MaintenanceCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceCommands.swift; sourceTree = "<group>"; };
+		5EE93A29AFBB2AA81B868EAE /* WarrantyCoverageState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyCoverageState.swift; sourceTree = "<group>"; };
+		5F3EDDE543274BE2E7EB0F1F /* GlobalSearchFrameworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalSearchFrameworkView.swift; sourceTree = "<group>"; };
+		5F56CA27ED00A95946D36AFA /* BlueprintDocumentSampleGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintDocumentSampleGenerator.swift; sourceTree = "<group>"; };
+		5FB7D35DEFB8877165B899DC /* SwiftDataMaintenanceTemplateRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataMaintenanceTemplateRepository.swift; sourceTree = "<group>"; };
+		6375B501DB2634CAB311E724 /* BlueprintTransitions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintTransitions.swift; sourceTree = "<group>"; };
+		64074D005A240F70790C3FF2 /* RoomManagerSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomManagerSheetView.swift; sourceTree = "<group>"; };
+		6696ABB13B177FAAE00EF865 /* BlueprintTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintTextField.swift; sourceTree = "<group>"; };
+		66E4913FA5B001EB03E790C3 /* TechnicalBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TechnicalBadge.swift; sourceTree = "<group>"; };
+		69380DDAE6E0A34325D5DA26 /* DocumentEditorSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentEditorSheetView.swift; sourceTree = "<group>"; };
+		6A689BB8257A34B457CE074C /* ValuationSnapshotEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationSnapshotEntity.swift; sourceTree = "<group>"; };
+		6A7F76B3BC475D656223A6A7 /* RoomEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomEntity.swift; sourceTree = "<group>"; };
+		6B3157CCF4CFC4B06CFC89B1 /* MaintenanceTemplateLibrarySection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTemplateLibrarySection.swift; sourceTree = "<group>"; };
+		6B66D2BD98B94ADA378A2C2D /* MaintenanceBlueprintCalendarCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceBlueprintCalendarCard.swift; sourceTree = "<group>"; };
+		6BE4F9F2A8C6141B792B8310 /* OverviewDashboardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewDashboardTests.swift; sourceTree = "<group>"; };
+		6D5BA31B8FA7DE0269F5A79D /* BlueprintConcentricHealthRings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintConcentricHealthRings.swift; sourceTree = "<group>"; };
+		6FC190E34AC4889BF45AD23F /* MaintenanceFeatureModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceFeatureModule.swift; sourceTree = "<group>"; };
+		6FE855325156BBA91F3CA48C /* OverviewFeatureModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewFeatureModule.swift; sourceTree = "<group>"; };
+		72AEDF28C7C2959A5B68A93A /* WarrantyPersistenceRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyPersistenceRecord.swift; sourceTree = "<group>"; };
+		74449661B3EE21619A9B43AB /* BuiltInThemeFactories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuiltInThemeFactories.swift; sourceTree = "<group>"; };
+		760004D0A51428D7C1944E7A /* ValuationTrendChartCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationTrendChartCard.swift; sourceTree = "<group>"; };
+		766FFD79F77943B2B0D35017 /* PersistenceRecordMappers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceRecordMappers.swift; sourceTree = "<group>"; };
+		78EC24495A40AD46D75A341A /* MaintenancePlanEditorSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenancePlanEditorSheetView.swift; sourceTree = "<group>"; };
+		7928BE989796F8963A58F1AF /* AssetLedgerQueryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLedgerQueryEngine.swift; sourceTree = "<group>"; };
+		7993E8BAFC250C91EEE5745C /* BlueprintGridDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintGridDecorator.swift; sourceTree = "<group>"; };
+		79F430775721EEE93F2179CB /* AssetWarrantyPanelCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetWarrantyPanelCard.swift; sourceTree = "<group>"; };
+		7B871643395631AB497E885A /* BlueprintErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintErrorStateView.swift; sourceTree = "<group>"; };
+		7CC249118772A7B325E26FB1 /* AssetsFeatureModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetsFeatureModule.swift; sourceTree = "<group>"; };
+		7D8729693A8EC9F5556ECCD9 /* AssetEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetEntity.swift; sourceTree = "<group>"; };
+		7E771EEF871D911BE5C7847A /* BlueprintSkeletonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintSkeletonView.swift; sourceTree = "<group>"; };
+		7F5238AE3B5CD1E3A4983506 /* AssetEditorSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetEditorSheetView.swift; sourceTree = "<group>"; };
+		7F75BBF01B8AEF468188780D /* RoomRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomRecord.swift; sourceTree = "<group>"; };
+		80542A91946853FEF2B6A02E /* DocumentVaultCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultCommands.swift; sourceTree = "<group>"; };
+		8054B501AC2C64CBD4F01C6F /* DesignSystemShowcaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystemShowcaseView.swift; sourceTree = "<group>"; };
+		8091BC6588EA4CB6CFD381DB /* UserNotificationMaintenanceScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationMaintenanceScheduler.swift; sourceTree = "<group>"; };
+		8267FC7879ED74C858821E6E /* IDomainEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDomainEvent.swift; sourceTree = "<group>"; };
+		8496D3FD9F1264F3E62C3486 /* MaintenanceTaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTaskDetailView.swift; sourceTree = "<group>"; };
+		860ADC65BAD27DA71411A663 /* BlueprintReportExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintReportExporter.swift; sourceTree = "<group>"; };
+		8626AC412A714E5971C401D6 /* BlueprintElevationTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintElevationTokens.swift; sourceTree = "<group>"; };
+		86EDF710019A2DD2B16718B2 /* IStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IStateMachine.swift; sourceTree = "<group>"; };
+		86F5E4F88FD8EE1408D5A6C4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		875284CE76E86942DE58EE8C /* OverviewExpenseInsightCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewExpenseInsightCardView.swift; sourceTree = "<group>"; };
+		88B1128BB0634E9A460DB571 /* OverviewShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewShellView.swift; sourceTree = "<group>"; };
+		8BD0C06CB25D79C341CEE34A /* BlueprintDepreciationChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintDepreciationChart.swift; sourceTree = "<group>"; };
+		8BD7ABF4A7ACAAB5A1071C37 /* SampleHouseholdCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleHouseholdCatalog.swift; sourceTree = "<group>"; };
+		8CC443DDB4D69CBDB50D6186 /* IDocumentBinaryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDocumentBinaryStore.swift; sourceTree = "<group>"; };
+		8E89D21A22C982370F8FBB18 /* BlueprintThemeRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintThemeRegistry.swift; sourceTree = "<group>"; };
+		8ED4982316BC566D3F66F82C /* DocumentRecordEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentRecordEntity.swift; sourceTree = "<group>"; };
+		8FACFB31AC0193B0167F8E4E /* AssetCategoryTemplateCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetCategoryTemplateCatalog.swift; sourceTree = "<group>"; };
+		9092BE092C150DCAB46A4976 /* ValuationAndExportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationAndExportTests.swift; sourceTree = "<group>"; };
+		90F7C024171A595141D0DB89 /* DomainEventBus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainEventBus.swift; sourceTree = "<group>"; };
+		91B72030E31D896617A7BDFF /* WarrantyOverviewPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyOverviewPageView.swift; sourceTree = "<group>"; };
+		93644B6F53B7BE4A7DA4A4BA /* GlobalSearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalSearchEngine.swift; sourceTree = "<group>"; };
+		93CFC77B25E578F04CCCDFC4 /* RoomSectionCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomSectionCardView.swift; sourceTree = "<group>"; };
+		94959DC49D97E37BF54CBB53 /* RoomHierarchyPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomHierarchyPolicy.swift; sourceTree = "<group>"; };
+		94A1E6EB50014427DC131643 /* BlueprintStepperField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintStepperField.swift; sourceTree = "<group>"; };
+		95F61BBC4694F0A988004C9F /* HearthDeepLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthDeepLink.swift; sourceTree = "<group>"; };
+		960A828DCB08C331E405D068 /* ValuationSnapshotRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationSnapshotRecord.swift; sourceTree = "<group>"; };
+		96723D1DE9E6A1039F0C6A67 /* ArchitecturalFrameDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchitecturalFrameDecorator.swift; sourceTree = "<group>"; };
+		974238932C224DD681A1B171 /* UserNotificationDocumentScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserNotificationDocumentScheduler.swift; sourceTree = "<group>"; };
+		97EC8E8C5BB339216A044714 /* TactileActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TactileActionButton.swift; sourceTree = "<group>"; };
+		97F48583551D0058DB83E2A3 /* WarrantyClaimEditorSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyClaimEditorSheetView.swift; sourceTree = "<group>"; };
+		9B9CEA3E6503B92B47594E16 /* MaintenancePlanService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenancePlanService.swift; sourceTree = "<group>"; };
+		9E5E5109D545EC10FB4775A6 /* OverviewTodoFeedCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewTodoFeedCardView.swift; sourceTree = "<group>"; };
+		9FE44B68A3361C676FE2E8C3 /* WarrantyNotificationBannerCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyNotificationBannerCard.swift; sourceTree = "<group>"; };
+		9FF2470DDD05996CB2C4C439 /* MaintenanceTaskState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTaskState.swift; sourceTree = "<group>"; };
+		A141A98073B3F3BC314AFF59 /* HouseholdValuationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseholdValuationEngine.swift; sourceTree = "<group>"; };
+		A14C146E9DC9D996387D13A3 /* MaintenanceLogEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceLogEntity.swift; sourceTree = "<group>"; };
+		A170BB1B644F41B676590A89 /* CommandDispatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandDispatcher.swift; sourceTree = "<group>"; };
+		A2149199421C1B17A6ADF16F /* BlueprintFormInputs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintFormInputs.swift; sourceTree = "<group>"; };
+		A3A03EAF163D8D69AD60F713 /* MaintenanceValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceValidator.swift; sourceTree = "<group>"; };
+		A5CFABC6ACC7A525E3E83E57 /* WarrantySummaryDashboardCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantySummaryDashboardCard.swift; sourceTree = "<group>"; };
+		A6AE8519ECA4835B73454521 /* IRoomRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IRoomRepository.swift; sourceTree = "<group>"; };
+		A75B7C53E68EF056BE90B494 /* SwiftDataRoomRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataRoomRepository.swift; sourceTree = "<group>"; };
+		A986112CC32EB066FC3FBA2D /* BlueprintAreaTrendChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintAreaTrendChart.swift; sourceTree = "<group>"; };
+		AA09A684B0803BD7B9E571E9 /* WarmPaperGrainDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarmPaperGrainDecorator.swift; sourceTree = "<group>"; };
+		AB612EF43736074F845A1218 /* AssetInventoryCSVExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetInventoryCSVExporter.swift; sourceTree = "<group>"; };
+		AC39836D3CFFE7AF407BC535 /* DocumentVaultSensoryObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultSensoryObserver.swift; sourceTree = "<group>"; };
+		AC4D15AACF069AE7BFCFB2B8 /* WarrantySensoryObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantySensoryObserver.swift; sourceTree = "<group>"; };
+		AE8919EA7CBC505A091F2144 /* BlueprintSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintSlider.swift; sourceTree = "<group>"; };
+		B250BAD9CD7790E81567D3D0 /* DocumentVaultAndValuationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultAndValuationTests.swift; sourceTree = "<group>"; };
+		B3610C21E941468D081C98A1 /* MaintenanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceViewModel.swift; sourceTree = "<group>"; };
+		B42042045B06DC1F8A1008FB /* MonetaryAmount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonetaryAmount.swift; sourceTree = "<group>"; };
+		B5851B8BF6020F135F74E135 /* BlueprintDialog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintDialog.swift; sourceTree = "<group>"; };
+		B7B7DD89BADEDDEAB95BFA89 /* ThemeEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeEnvironment.swift; sourceTree = "<group>"; };
+		B8E372103DD2093CD46E3B22 /* OverviewTrendInsightCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewTrendInsightCardView.swift; sourceTree = "<group>"; };
+		BA043C48FCF11521AE1C9236 /* IBlueprintThemeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IBlueprintThemeFactory.swift; sourceTree = "<group>"; };
+		BA11469DA59B73B9F304A018 /* AssetLedgerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLedgerService.swift; sourceTree = "<group>"; };
+		BB33B6359FBCA4C8C01AFACD /* BlueprintStackedBarChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintStackedBarChart.swift; sourceTree = "<group>"; };
+		BB9C21BF79AFF328E0CF88B0 /* BlueprintTypographyTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintTypographyTokens.swift; sourceTree = "<group>"; };
+		BBB415D370BC05F3121EA073 /* Hearth.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Hearth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBDB1C69DBE7609C05B92678 /* BlueprintColorTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintColorTokens.swift; sourceTree = "<group>"; };
+		BE56197B9995A022D9055044 /* DocumentVaultQueryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultQueryEngine.swift; sourceTree = "<group>"; };
+		BF648831F087952476939FDA /* MaintenanceRescheduleSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceRescheduleSheetView.swift; sourceTree = "<group>"; };
+		C0C94A991B797D335CB0B8DA /* SwiftDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataStack.swift; sourceTree = "<group>"; };
+		C205936CC5CFFE8C2D09EBD1 /* IosHapticFeedbackStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IosHapticFeedbackStrategy.swift; sourceTree = "<group>"; };
+		C2348E09C7DF867C5DFC3FEE /* BlueprintBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintBanner.swift; sourceTree = "<group>"; };
+		C33F4B3B87E27D01747053DE /* AssetRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetRecord.swift; sourceTree = "<group>"; };
+		C3A2AECC913FCD7AC4401109 /* ISensoryFeedbackCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ISensoryFeedbackCoordinator.swift; sourceTree = "<group>"; };
+		C3CDC1DE6D73D119A2FCE1A0 /* BlueprintChartPrimitives.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintChartPrimitives.swift; sourceTree = "<group>"; };
+		C4D6BDC066FED15344C2100D /* MetricReadout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricReadout.swift; sourceTree = "<group>"; };
+		C56B1A111F0ECD88DB7F2B8E /* OverviewValuationCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewValuationCardView.swift; sourceTree = "<group>"; };
+		C6C262926A2950193C5B2C24 /* IndustrialBlueprintThemeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndustrialBlueprintThemeFactory.swift; sourceTree = "<group>"; };
+		C7D31DAAB0FA9674CC4EE218 /* AppBootstrapState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBootstrapState.swift; sourceTree = "<group>"; };
+		C910E22B9F4DBEC7F0812229 /* AssetLedgerCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLedgerCommands.swift; sourceTree = "<group>"; };
+		CC5ED53C479D5AC14837E70F /* AppDependencyContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencyContainer.swift; sourceTree = "<group>"; };
+		CD0A61EADF48E6BC764DF2F0 /* OverviewDistributionInsightCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewDistributionInsightCardView.swift; sourceTree = "<group>"; };
+		CDE52E69A35DDB3F1D8E71CF /* AssetLedgerFilterBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLedgerFilterBarView.swift; sourceTree = "<group>"; };
+		CE31F20DCFEC64585CE6172A /* HearthUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HearthUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE65032165C2DCCA793CB503 /* BlueprintMotionTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintMotionTokens.swift; sourceTree = "<group>"; };
+		CF32406A471D4C57FD32F431 /* WarrantyEditorSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyEditorSheetView.swift; sourceTree = "<group>"; };
+		D01F18D9797FCBAC9D518F78 /* OverviewQueryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewQueryEngine.swift; sourceTree = "<group>"; };
+		D0A6A482C98B833E14989D5A /* MaintenanceScheduleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceScheduleEngine.swift; sourceTree = "<group>"; };
+		D0AA98154741D7AF803A799F /* OverviewEventRefreshObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewEventRefreshObserver.swift; sourceTree = "<group>"; };
+		D13831BAA3840B6DEA3B8C18 /* BlueprintDemoPhotoGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintDemoPhotoGenerator.swift; sourceTree = "<group>"; };
+		D23E629EE8A6BAFAEA4BE167 /* BlueprintTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintTabBar.swift; sourceTree = "<group>"; };
+		D3F9E6BA40A3F65A9860CCB8 /* BlueprintToast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintToast.swift; sourceTree = "<group>"; };
+		D5477FA6BB095AC97E2A16E0 /* BlueprintIconographyTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintIconographyTokens.swift; sourceTree = "<group>"; };
+		D56727549B8BA2CD76617405 /* ValuationExportWorkflowState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationExportWorkflowState.swift; sourceTree = "<group>"; };
+		DC1F8C989D41D13CDBB895EB /* IAssetRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAssetRepository.swift; sourceTree = "<group>"; };
+		DD5EA6CA52147D09A45BF7B2 /* SwiftDataAssetRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataAssetRepository.swift; sourceTree = "<group>"; };
+		DE62BFC1EE97E9D7B2636719 /* MaintenanceRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceRootView.swift; sourceTree = "<group>"; };
+		DE638406A45666CAF6832784 /* MechanicalWaveformSynthesizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MechanicalWaveformSynthesizer.swift; sourceTree = "<group>"; };
+		E0CFC3FDE9AFA811C83CAAAA /* HearthTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HearthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0DB6B7B6DD2D5A6A0BA1557 /* LowLatencySynthesizedAudioPool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LowLatencySynthesizedAudioPool.swift; sourceTree = "<group>"; };
+		E0E83C88C049FDA148EFC248 /* ValuationAndExportFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationAndExportFlowUITests.swift; sourceTree = "<group>"; };
+		E4A4A09A4FAB01FA46F7E10F /* WarrantyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyDetailView.swift; sourceTree = "<group>"; };
+		E4B366ECA9E4892845E46205 /* MaintenanceModuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceModuleTests.swift; sourceTree = "<group>"; };
+		E53287E02227AF07213D020B /* ProfileFeatureModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileFeatureModule.swift; sourceTree = "<group>"; };
+		E55A24A87840E2412322F6DD /* IAudioFeedbackPool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAudioFeedbackPool.swift; sourceTree = "<group>"; };
+		E66BCFD98976BFCE6CFA7958 /* BlueprintActionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintActionSheet.swift; sourceTree = "<group>"; };
+		E773ADF17F74AC98FAE590A4 /* AssetLedgerValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetLedgerValidator.swift; sourceTree = "<group>"; };
+		E88A189E316F7BB98A57040D /* BlueprintCSVPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlueprintCSVPreviewView.swift; sourceTree = "<group>"; };
+		EC33ADF6EA567415B58B5B20 /* SwiftDataDocumentRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataDocumentRepository.swift; sourceTree = "<group>"; };
+		EEF75AFB9822B39FC1B88162 /* IDocumentRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDocumentRepository.swift; sourceTree = "<group>"; };
+		EF3B46CAC04C319D1FEC2F6F /* WarrantyTrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyTrackingService.swift; sourceTree = "<group>"; };
+		EF7DE9A0553A1B7C5718BA78 /* HearthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HearthApp.swift; sourceTree = "<group>"; };
+		EFB4B22CA0CC5861C7B19C1B /* WarrantyRuleManagerSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyRuleManagerSheetView.swift; sourceTree = "<group>"; };
+		EFC57B09E5D6039E66A959A1 /* MaintenanceTaskRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceTaskRecord.swift; sourceTree = "<group>"; };
+		F24BFC7EC0A9B1254B8DE885 /* AssetsLedgerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetsLedgerViewModel.swift; sourceTree = "<group>"; };
+		F2FDECF7D4B197B83012B616 /* IViewDecorator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IViewDecorator.swift; sourceTree = "<group>"; };
+		F30808E9CC2F4D67E5DEC19D /* ValuationExportStudioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValuationExportStudioViewModel.swift; sourceTree = "<group>"; };
+		F3092C660F39D44029D407F9 /* AppExperienceState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExperienceState.swift; sourceTree = "<group>"; };
+		F3DBB4C632814B225C213384 /* WarrantyCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarrantyCommands.swift; sourceTree = "<group>"; };
+		F400E8DBD981B6BB773F6BEF /* MaintenanceLogRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceLogRecord.swift; sourceTree = "<group>"; };
+		F4BC5E4E47F81871914AC488 /* DocumentVaultFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentVaultFlowUITests.swift; sourceTree = "<group>"; };
+		F7D88BE2FBB321EADA927D8C /* BuiltInMaintenanceTemplateCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuiltInMaintenanceTemplateCatalog.swift; sourceTree = "<group>"; };
+		F98F4CC597CF53E21AF133E6 /* IValuationPolicyStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IValuationPolicyStrategy.swift; sourceTree = "<group>"; };
+		F9A1B6DA2B50B6312A9332DC /* AssetValuationExportSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetValuationExportSectionView.swift; sourceTree = "<group>"; };
+		FD4A2B84CAEB7E160F54B365 /* IWarrantyEvaluationStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IWarrantyEvaluationStrategy.swift; sourceTree = "<group>"; };
+		FED6596E3BDE098660FFD98F /* SwiftDataWarrantyRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataWarrantyRepository.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		01692055712901B178151A0D /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				E53287E02227AF07213D020B /* ProfileFeatureModule.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		05554DF0CDAB606C1E64C25E /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				5E34F77C83D7017225962C41 /* MaintenanceCommands.swift */,
+				9B9CEA3E6503B92B47594E16 /* MaintenancePlanService.swift */,
+				067E41707502AA1DE1DF7F6B /* MaintenanceQueryEngine.swift */,
+				0C8490853F273EB0CD26DC49 /* MaintenanceSensoryObserver.swift */,
+				A3A03EAF163D8D69AD60F713 /* MaintenanceValidator.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		0752E803C720B22DC52C6236 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				0B2463444C766314EF0633B3 /* Application */,
+				C580BAAE49B306C2AD6373E3 /* Domain */,
+				DE419CDF0B302D8CAD9CA5BF /* Presentation */,
+				7CC249118772A7B325E26FB1 /* AssetsFeatureModule.swift */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		0B2463444C766314EF0633B3 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				F24BFC7EC0A9B1254B8DE885 /* AssetsLedgerViewModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		0B93711EA08DAFFBCE9C4600 /* Decorators */ = {
+			isa = PBXGroup;
+			children = (
+				96723D1DE9E6A1039F0C6A67 /* ArchitecturalFrameDecorator.swift */,
+				08C04466473D64DF38ACF393 /* BlueprintElevationDecorator.swift */,
+				7993E8BAFC250C91EEE5745C /* BlueprintGridDecorator.swift */,
+				F2FDECF7D4B197B83012B616 /* IViewDecorator.swift */,
+				AA09A684B0803BD7B9E571E9 /* WarmPaperGrainDecorator.swift */,
+			);
+			path = Decorators;
+			sourceTree = "<group>";
+		};
+		157302EA415DEE28D331360F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8FACFB31AC0193B0167F8E4E /* AssetCategoryTemplateCatalog.swift */,
+				06DF20B80387891A8E50894D /* AssetValuationSummaryService.swift */,
+				F7D88BE2FBB321EADA927D8C /* BuiltInMaintenanceTemplateCatalog.swift */,
+				93644B6F53B7BE4A7DA4A4BA /* GlobalSearchEngine.swift */,
+				29805E652A07D48D21904887 /* HouseholdSnapshotProjector.swift */,
+				023FE96844FB5BBE777F86A9 /* IDocumentNotificationScheduler.swift */,
+				2A484D82EC5468950F78FBC0 /* IMaintenanceNotificationScheduler.swift */,
+				2C9C0DDFCC3AE9AF8C103264 /* IWarrantyNotificationScheduler.swift */,
+				D0A6A482C98B833E14989D5A /* MaintenanceScheduleEngine.swift */,
+				94959DC49D97E37BF54CBB53 /* RoomHierarchyPolicy.swift */,
+				094F76A16AEE0DC7F15919BA /* SampleDataSeeder.swift */,
+				8BD7ABF4A7ACAAB5A1071C37 /* SampleHouseholdCatalog.swift */,
+				3D286C9FE013A4CD5F3438B8 /* WarrantyRuleEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		19A26E1C870F92ABEBFB08F5 /* DocumentVault */ = {
+			isa = PBXGroup;
+			children = (
+				1ADDA76A7551380273029916 /* Application */,
+				D872C8492066D197969DC044 /* Domain */,
+				25E35607C8457C81DE96C362 /* Presentation */,
+			);
+			path = DocumentVault;
+			sourceTree = "<group>";
+		};
+		1ADDA76A7551380273029916 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				2398D0B90ADAFD80B90CF606 /* DocumentVaultViewModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		20F11D8C393927CF3EF1AB77 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				974238932C224DD681A1B171 /* UserNotificationDocumentScheduler.swift */,
+				8091BC6588EA4CB6CFD381DB /* UserNotificationMaintenanceScheduler.swift */,
+				426C8EFF58B8A46C32457292 /* UserNotificationWarrantyScheduler.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		232984D14D04008E031E8E3C /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				B3610C21E941468D081C98A1 /* MaintenanceViewModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		258B4FD65394C567AE2E5E4E /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				DD5EA6CA52147D09A45BF7B2 /* SwiftDataAssetRepository.swift */,
+				EC33ADF6EA567415B58B5B20 /* SwiftDataDocumentRepository.swift */,
+				49ADB868512C315522F6970A /* SwiftDataMaintenanceRepository.swift */,
+				5FB7D35DEFB8877165B899DC /* SwiftDataMaintenanceTemplateRepository.swift */,
+				A75B7C53E68EF056BE90B494 /* SwiftDataRoomRepository.swift */,
+				4C13E95614E810FC9470B30C /* SwiftDataValuationSnapshotRepository.swift */,
+				FED6596E3BDE098660FFD98F /* SwiftDataWarrantyRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		25E35607C8457C81DE96C362 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				A9F56DC70B32CB78FDD67808 /* Components */,
+				2943065329B3D8D8A773B097 /* DocumentDetailView.swift */,
+				69380DDAE6E0A34325D5DA26 /* DocumentEditorSheetView.swift */,
+				23E576C672AD1E3E816104A9 /* DocumentVaultRootView.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		27EBF818246507B3112230EE /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				6B66D2BD98B94ADA378A2C2D /* MaintenanceBlueprintCalendarCard.swift */,
+				2B57B768E10D1CA061A450AE /* MaintenanceNotificationBannerCard.swift */,
+				6B3157CCF4CFC4B06CFC89B1 /* MaintenanceTemplateLibrarySection.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		2C706C1AE1689716C72D5A82 = {
+			isa = PBXGroup;
+			children = (
+				678A98C19D78DBB9B383EB83 /* Hearth */,
+				5938ECA3AFDF904D21320ADD /* HearthTests */,
+				79279D1392C5882A5CE80468 /* HearthUITests */,
+				98F50AE03A1AFB85C69BC3DE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2F61D7F41C516A4A22F5FC17 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				8054B501AC2C64CBD4F01C6F /* DesignSystemShowcaseView.swift */,
+				3245F2935177D378999DCDC9 /* SettingsFrameworkView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		30F2331EE6D704B9E58BB879 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				AB612EF43736074F845A1218 /* AssetInventoryCSVExporter.swift */,
+				D56727549B8BA2CD76617405 /* ValuationExportWorkflowState.swift */,
+				352B581420171CFD94E2A86B /* ValuationSnapshotService.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		3139B3D25343DC772F8DF4D3 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				49B57DA096F9AEC4DAD4601E /* OverviewDashboardViewModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		3205C18602B9A28F4E8C176B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7D8729693A8EC9F5556ECCD9 /* AssetEntity.swift */,
+				1EFF7A983F36C972723F71AD /* AssetPhotoReference.swift */,
+				8ED4982316BC566D3F66F82C /* DocumentRecordEntity.swift */,
+				A14C146E9DC9D996387D13A3 /* MaintenanceLogEntity.swift */,
+				27B9AD203B011B4866D39084 /* MaintenanceTaskEntity.swift */,
+				20546A8340EC50A940FB0A00 /* MaintenanceTemplateEntity.swift */,
+				B42042045B06DC1F8A1008FB /* MonetaryAmount.swift */,
+				6A7F76B3BC475D656223A6A7 /* RoomEntity.swift */,
+				6A689BB8257A34B457CE074C /* ValuationSnapshotEntity.swift */,
+				0F70233568B877592B290858 /* WarrantyRecordEntity.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		368BAD486D22567E7890EBD5 /* Factory */ = {
+			isa = PBXGroup;
+			children = (
+				8E89D21A22C982370F8FBB18 /* BlueprintThemeRegistry.swift */,
+				74449661B3EE21619A9B43AB /* BuiltInThemeFactories.swift */,
+				BA043C48FCF11521AE1C9236 /* IBlueprintThemeFactory.swift */,
+				C6C262926A2950193C5B2C24 /* IndustrialBlueprintThemeFactory.swift */,
+				B7B7DD89BADEDDEAB95BFA89 /* ThemeEnvironment.swift */,
+				4EE68364AB7C18D98DADBE31 /* ThemeStore.swift */,
+			);
+			path = Factory;
+			sourceTree = "<group>";
+		};
+		37CE42A76B8FFD1C071BBE6E /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				75F7A3F9041B750CFB742074 /* Architecture */,
+				7D37B22F3936D617CA36DF79 /* Command */,
+				7F342971C3AD0D02F7BCEA8F /* Events */,
+				E2A49999825E1420888AD325 /* Sensory */,
+				5B8C1FA1F01E497A3A90F7DC /* State */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3EA27EBA6491CB3E4792D045 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				A986112CC32EB066FC3FBA2D /* BlueprintAreaTrendChart.swift */,
+				C3CDC1DE6D73D119A2FCE1A0 /* BlueprintChartPrimitives.swift */,
+				6D5BA31B8FA7DE0269F5A79D /* BlueprintConcentricHealthRings.swift */,
+				175603EBB02921E134DC5FEB /* BlueprintDonutDistributionChart.swift */,
+				BB33B6359FBCA4C8C01AFACD /* BlueprintStackedBarChart.swift */,
+			);
+			path = Charts;
+			sourceTree = "<group>";
+		};
+		4008CD2F1507CA9F726815CD /* Warranty */ = {
+			isa = PBXGroup;
+			children = (
+				DDEA341A11B4055DE01E692C /* Application */,
+				5F24D6930C2AFEC4F600C1CA /* Domain */,
+				D4CE2FFF789A62EFA8188508 /* Presentation */,
+			);
+			path = Warranty;
+			sourceTree = "<group>";
+		};
+		434D06A2F108EACA072CFB37 /* Valuation */ = {
+			isa = PBXGroup;
+			children = (
+				56E382D5FFE284DFF3E22D71 /* Application */,
+				30F2331EE6D704B9E58BB879 /* Domain */,
+				B3A2C07417F0E444B5990870 /* Presentation */,
+			);
+			path = Valuation;
+			sourceTree = "<group>";
+		};
+		445BE1C72B98BE6C140F6DEC /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				79F430775721EEE93F2179CB /* AssetWarrantyPanelCard.swift */,
+				9FE44B68A3361C676FE2E8C3 /* WarrantyNotificationBannerCard.swift */,
+				29A657F0C7334CBE9A8F4B4D /* WarrantyProofPhotoPlateView.swift */,
+				A5CFABC6ACC7A525E3E83E57 /* WarrantySummaryDashboardCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		45F4497F2CC3920503576CFF /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E88A189E316F7BB98A57040D /* BlueprintCSVPreviewView.swift */,
+				760004D0A51428D7C1944E7A /* ValuationTrendChartCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		56E382D5FFE284DFF3E22D71 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				F30808E9CC2F4D67E5DEC19D /* ValuationExportStudioViewModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		5938ECA3AFDF904D21320ADD /* HearthTests */ = {
+			isa = PBXGroup;
+			children = (
+				54F219951C5158048B149865 /* ArchitectureSkeletonTests.swift */,
+				2D90F8476329F3CAA5541CE2 /* AssetsLedgerTests.swift */,
+				236AFAFCBDE307E670349318 /* DesignSystemAndShellTests.swift */,
+				B250BAD9CD7790E81567D3D0 /* DocumentVaultAndValuationTests.swift */,
+				E4B366ECA9E4892845E46205 /* MaintenanceModuleTests.swift */,
+				6BE4F9F2A8C6141B792B8310 /* OverviewDashboardTests.swift */,
+				9092BE092C150DCAB46A4976 /* ValuationAndExportTests.swift */,
+				062205125AD1FC338B5F292F /* WarrantyModuleTests.swift */,
+			);
+			path = HearthTests;
+			sourceTree = "<group>";
+		};
+		5B8C1FA1F01E497A3A90F7DC /* State */ = {
+			isa = PBXGroup;
+			children = (
+				86EDF710019A2DD2B16718B2 /* IStateMachine.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		5C6584E122783A67B6B72A71 /* Maintenance */ = {
+			isa = PBXGroup;
+			children = (
+				232984D14D04008E031E8E3C /* Application */,
+				05554DF0CDAB606C1E64C25E /* Domain */,
+				DE19EEE5A78AF259A6CAC5FC /* Presentation */,
+				6FC190E34AC4889BF45AD23F /* MaintenanceFeatureModule.swift */,
+			);
+			path = Maintenance;
+			sourceTree = "<group>";
+		};
+		5F24D6930C2AFEC4F600C1CA /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				F3DBB4C632814B225C213384 /* WarrantyCommands.swift */,
+				2ADB5FAF3BBAD8B3A4BE6803 /* WarrantyQueryEngine.swift */,
+				AC4D15AACF069AE7BFCFB2B8 /* WarrantySensoryObserver.swift */,
+				EF3B46CAC04C319D1FEC2F6F /* WarrantyTrackingService.swift */,
+				09EC7C86D30652C877A3C40F /* WarrantyValidator.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		651176A4B655F75F845FA8F1 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				CDE52E69A35DDB3F1D8E71CF /* AssetLedgerFilterBarView.swift */,
+				2F5DADA73A7F0891C004E610 /* AssetPhotoPlateView.swift */,
+				081A59E16FC5379A66EEC65D /* AssetValuationSummaryCard.swift */,
+				93CFC77B25E578F04CCCDFC4 /* RoomSectionCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		678A98C19D78DBB9B383EB83 /* Hearth */ = {
+			isa = PBXGroup;
+			children = (
+				7AB8DBAAE03DA8A658804872 /* App */,
+				37CE42A76B8FFD1C071BBE6E /* Core */,
+				DBD920FB47B8CC23786DC8B0 /* Data */,
+				6A9C9AE6EA1E48FD2DC69DC6 /* DesignSystem */,
+				93E2ABE6F7E99482321F8453 /* Domain */,
+				7EA46010896E8FBDFD302D93 /* Features */,
+				6A63FD3F94FCF5763CC1E23F /* Resources */,
+			);
+			path = Hearth;
+			sourceTree = "<group>";
+		};
+		6A63FD3F94FCF5763CC1E23F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				86F5E4F88FD8EE1408D5A6C4 /* Assets.xcassets */,
+				1FA22AE6784F6DD9D8F34933 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6A9C9AE6EA1E48FD2DC69DC6 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				8A66B41073D88EB6C8F2A5B2 /* Components */,
+				0B93711EA08DAFFBCE9C4600 /* Decorators */,
+				368BAD486D22567E7890EBD5 /* Factory */,
+				F2A64498EEF1687F2403EAEC /* Motion */,
+				CF57F4F56373C0DF421BA4C9 /* Tokens */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		6E84B5F6A887AC7562D3A321 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				BD34FBE1DC71E34CC8AEEA39 /* Mappers */,
+				8CC12CDD03AA98F2AED6A2A7 /* Models */,
+				258B4FD65394C567AE2E5E4E /* Repositories */,
+				C0C94A991B797D335CB0B8DA /* SwiftDataStack.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		71D66B1F501529FFCAA0AD72 /* Overview */ = {
+			isa = PBXGroup;
+			children = (
+				3139B3D25343DC772F8DF4D3 /* Application */,
+				7A5F671867B8F53F9463DCC2 /* Domain */,
+				834455BEA33BA6D021DFB8A2 /* Presentation */,
+				6FE855325156BBA91F3CA48C /* OverviewFeatureModule.swift */,
+			);
+			path = Overview;
+			sourceTree = "<group>";
+		};
+		7211CDEDCA4D72F513D4FFC2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				CD0A61EADF48E6BC764DF2F0 /* OverviewDistributionInsightCardView.swift */,
+				33B7FF3E3F53270823AF9BC4 /* OverviewEmptyOnboardingView.swift */,
+				875284CE76E86942DE58EE8C /* OverviewExpenseInsightCardView.swift */,
+				390F0507C32777F395099AA9 /* OverviewHealthCardView.swift */,
+				9E5E5109D545EC10FB4775A6 /* OverviewTodoFeedCardView.swift */,
+				B8E372103DD2093CD46E3B22 /* OverviewTrendInsightCardView.swift */,
+				C56B1A111F0ECD88DB7F2B8E /* OverviewValuationCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		75F7A3F9041B750CFB742074 /* Architecture */ = {
+			isa = PBXGroup;
+			children = (
+				51890D73B17A1A11C585E46A /* ClockAndIDProvider.swift */,
+				95F61BBC4694F0A988004C9F /* HearthDeepLink.swift */,
+				3CA9495E83953338E4AB8E45 /* HearthError.swift */,
+			);
+			path = Architecture;
+			sourceTree = "<group>";
+		};
+		79279D1392C5882A5CE80468 /* HearthUITests */ = {
+			isa = PBXGroup;
+			children = (
+				0D8347A637CCF7A2EF5F028E /* AssetLedgerFlowUITests.swift */,
+				F4BC5E4E47F81871914AC488 /* DocumentVaultFlowUITests.swift */,
+				4DFB00368FB818FB97D6C58B /* MaintenanceFlowUITests.swift */,
+				404DC1EC4EADF1836BAD9FF0 /* OverviewDashboardFlowUITests.swift */,
+				E0E83C88C049FDA148EFC248 /* ValuationAndExportFlowUITests.swift */,
+				2E76656BD0497740C2D5726E /* WarrantyFlowUITests.swift */,
+			);
+			path = HearthUITests;
+			sourceTree = "<group>";
+		};
+		7A5F671867B8F53F9463DCC2 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				1B2EC6459CACF6DB0975EBCF /* OverviewDashboardModels.swift */,
+				D0AA98154741D7AF803A799F /* OverviewEventRefreshObserver.swift */,
+				D01F18D9797FCBAC9D518F78 /* OverviewQueryEngine.swift */,
+				4F577E2A12E68FC441159AFF /* OverviewQueryService.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		7AB8DBAAE03DA8A658804872 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CC5ED53C479D5AC14837E70F /* AppDependencyContainer.swift */,
+				F3092C660F39D44029D407F9 /* AppExperienceState.swift */,
+				18F71B5DE6D8D702D9BC07D1 /* FeatureModuleRegistry.swift */,
+				EF7DE9A0553A1B7C5718BA78 /* HearthApp.swift */,
+				4995173E743801D5E2EB38BF /* RootShellView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7D37B22F3936D617CA36DF79 /* Command */ = {
+			isa = PBXGroup;
+			children = (
+				A170BB1B644F41B676590A89 /* CommandDispatcher.swift */,
+				580D7F2451875D01A302D36B /* IHearthCommand.swift */,
+			);
+			path = Command;
+			sourceTree = "<group>";
+		};
+		7EA46010896E8FBDFD302D93 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				0752E803C720B22DC52C6236 /* Assets */,
+				19A26E1C870F92ABEBFB08F5 /* DocumentVault */,
+				5C6584E122783A67B6B72A71 /* Maintenance */,
+				9E05A9E459286B7DBEB7CA66 /* Onboarding */,
+				71D66B1F501529FFCAA0AD72 /* Overview */,
+				01692055712901B178151A0D /* Profile */,
+				FB7E5C5BF08FD79C546A8064 /* Search */,
+				2F61D7F41C516A4A22F5FC17 /* Settings */,
+				434D06A2F108EACA072CFB37 /* Valuation */,
+				4008CD2F1507CA9F726815CD /* Warranty */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		7F342971C3AD0D02F7BCEA8F /* Events */ = {
+			isa = PBXGroup;
+			children = (
+				90F7C024171A595141D0DB89 /* DomainEventBus.swift */,
+				8267FC7879ED74C858821E6E /* IDomainEvent.swift */,
+			);
+			path = Events;
+			sourceTree = "<group>";
+		};
+		80104D8B5C31BBED0524354D /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				D13831BAA3840B6DEA3B8C18 /* BlueprintDemoPhotoGenerator.swift */,
+				1EBF8C4E0647E7E24346BF19 /* FileSystemAssetPhotoStore.swift */,
+				435DF1C62DB6810E75CC90DB /* FileSystemDocumentBinaryStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		81652BCFA26012CEC67FFCB9 /* Sensory */ = {
+			isa = PBXGroup;
+			children = (
+				1B54132E33CBA0DAB9F35A39 /* HapticStrategyFamily.swift */,
+				C205936CC5CFFE8C2D09EBD1 /* IosHapticFeedbackStrategy.swift */,
+				E0DB6B7B6DD2D5A6A0BA1557 /* LowLatencySynthesizedAudioPool.swift */,
+				DE638406A45666CAF6832784 /* MechanicalWaveformSynthesizer.swift */,
+				2AA42327614043FC883B7BE5 /* SensoryCoordinatorHapticAdapter.swift */,
+			);
+			path = Sensory;
+			sourceTree = "<group>";
+		};
+		834455BEA33BA6D021DFB8A2 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				7211CDEDCA4D72F513D4FFC2 /* Components */,
+				88B1128BB0634E9A460DB571 /* OverviewShellView.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		8A66B41073D88EB6C8F2A5B2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3EA27EBA6491CB3E4792D045 /* Charts */,
+				E66BCFD98976BFCE6CFA7958 /* BlueprintActionSheet.swift */,
+				C2348E09C7DF867C5DFC3FEE /* BlueprintBanner.swift */,
+				41A54293ED8E61F878134723 /* BlueprintCard.swift */,
+				8BD0C06CB25D79C341CEE34A /* BlueprintDepreciationChart.swift */,
+				B5851B8BF6020F135F74E135 /* BlueprintDialog.swift */,
+				17044F8FA347E59303307976 /* BlueprintEmptyStateView.swift */,
+				7B871643395631AB497E885A /* BlueprintErrorStateView.swift */,
+				A2149199421C1B17A6ADF16F /* BlueprintFormInputs.swift */,
+				3B8BF237101563E04B647658 /* BlueprintListCell.swift */,
+				240AAE29F0E57D571C69BC6D /* BlueprintPageHeader.swift */,
+				5983A937D867A6DFCBD44955 /* BlueprintProgressRing.swift */,
+				5A3952B857CDA65ABD6F1BEE /* BlueprintPullToRefreshScrollView.swift */,
+				5B2A4E79F16DF3816642032F /* BlueprintRotaryKnob.swift */,
+				560ADDF150FD2D6F7613DF08 /* BlueprintSearchBar.swift */,
+				425127650621207131B0772B /* BlueprintSegmentedControl.swift */,
+				7E771EEF871D911BE5C7847A /* BlueprintSkeletonView.swift */,
+				AE8919EA7CBC505A091F2144 /* BlueprintSlider.swift */,
+				94A1E6EB50014427DC131643 /* BlueprintStepperField.swift */,
+				D23E629EE8A6BAFAEA4BE167 /* BlueprintTabBar.swift */,
+				0752C5EAE85209F748EA91F7 /* BlueprintTagChip.swift */,
+				6696ABB13B177FAAE00EF865 /* BlueprintTextField.swift */,
+				D3F9E6BA40A3F65A9860CCB8 /* BlueprintToast.swift */,
+				060FE6444264A3FED48BE892 /* BlueprintToggleSwitch.swift */,
+				C4D6BDC066FED15344C2100D /* MetricReadout.swift */,
+				97EC8E8C5BB339216A044714 /* TactileActionButton.swift */,
+				66E4913FA5B001EB03E790C3 /* TechnicalBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		8CC12CDD03AA98F2AED6A2A7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C33F4B3B87E27D01747053DE /* AssetRecord.swift */,
+				52C3E5AA866BB7AFCF60AB02 /* DocumentPersistenceRecord.swift */,
+				F400E8DBD981B6BB773F6BEF /* MaintenanceLogRecord.swift */,
+				EFC57B09E5D6039E66A959A1 /* MaintenanceTaskRecord.swift */,
+				477F89E22C9871EC85A012A5 /* MaintenanceTemplateRecord.swift */,
+				7F75BBF01B8AEF468188780D /* RoomRecord.swift */,
+				960A828DCB08C331E405D068 /* ValuationSnapshotRecord.swift */,
+				72AEDF28C7C2959A5B68A93A /* WarrantyPersistenceRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		93E2ABE6F7E99482321F8453 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				D5A4D2B1E047D721AFDA2ECF /* Events */,
+				3205C18602B9A28F4E8C176B /* Models */,
+				E53DB08558E555FE2AF7A3C7 /* Repositories */,
+				157302EA415DEE28D331360F /* Services */,
+				A3A691DF399673BEA8573B0F /* States */,
+				BA134CCDD032CDF546192A77 /* Strategies */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		98F50AE03A1AFB85C69BC3DE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BBB415D370BC05F3121EA073 /* Hearth.app */,
+				E0CFC3FDE9AFA811C83CAAAA /* HearthTests.xctest */,
+				CE31F20DCFEC64585CE6172A /* HearthUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9E05A9E459286B7DBEB7CA66 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				16597AB960610F7DF3EB36D9 /* OnboardingFlowView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A3A691DF399673BEA8573B0F /* States */ = {
+			isa = PBXGroup;
+			children = (
+				C7D31DAAB0FA9674CC4EE218 /* AppBootstrapState.swift */,
+				05A2AC4E924ED4B1FA0A450B /* AssetLifecycleState.swift */,
+				9FF2470DDD05996CB2C4C439 /* MaintenanceTaskState.swift */,
+				5EE93A29AFBB2AA81B868EAE /* WarrantyCoverageState.swift */,
+			);
+			path = States;
+			sourceTree = "<group>";
+		};
+		A9F56DC70B32CB78FDD67808 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F9A1B6DA2B50B6312A9332DC /* AssetValuationExportSectionView.swift */,
+				00E1B095569F38318F5A2B08 /* BlueprintPDFKitView.swift */,
+				438AB715236B88738DCF573F /* DocumentCaptureComponents.swift */,
+				35A493AF07EA137CEE1B205B /* DocumentVaultListSectionView.swift */,
+				0BD85174929E90ACE1C6F18F /* MultiPageDocumentBrowserView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		B3A2C07417F0E444B5990870 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				45F4497F2CC3920503576CFF /* Components */,
+				3E2AAF644F11562EDA8A2075 /* ValuationExportStudioSheetView.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		BA134CCDD032CDF546192A77 /* Strategies */ = {
+			isa = PBXGroup;
+			children = (
+				063D47059B629E94F5B247AE /* IDepreciationStrategy.swift */,
+				17F433D936684FE215DF27D9 /* IMaintenanceRecurrenceStrategy.swift */,
+				F98F4CC597CF53E21AF133E6 /* IValuationPolicyStrategy.swift */,
+				FD4A2B84CAEB7E160F54B365 /* IWarrantyEvaluationStrategy.swift */,
+			);
+			path = Strategies;
+			sourceTree = "<group>";
+		};
+		BD34FBE1DC71E34CC8AEEA39 /* Mappers */ = {
+			isa = PBXGroup;
+			children = (
+				766FFD79F77943B2B0D35017 /* PersistenceRecordMappers.swift */,
+			);
+			path = Mappers;
+			sourceTree = "<group>";
+		};
+		C580BAAE49B306C2AD6373E3 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				C910E22B9F4DBEC7F0812229 /* AssetLedgerCommands.swift */,
+				7928BE989796F8963A58F1AF /* AssetLedgerQueryEngine.swift */,
+				3DFC58FBE5158D9B9A843AD3 /* AssetLedgerSensoryObserver.swift */,
+				BA11469DA59B73B9F304A018 /* AssetLedgerService.swift */,
+				E773ADF17F74AC98FAE590A4 /* AssetLedgerValidator.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		CF57F4F56373C0DF421BA4C9 /* Tokens */ = {
+			isa = PBXGroup;
+			children = (
+				BBDB1C69DBE7609C05B92678 /* BlueprintColorTokens.swift */,
+				8626AC412A714E5971C401D6 /* BlueprintElevationTokens.swift */,
+				D5477FA6BB095AC97E2A16E0 /* BlueprintIconographyTokens.swift */,
+				21DF1A0D67B00E4F3F25CF34 /* BlueprintSpacingTokens.swift */,
+				BB9C21BF79AFF328E0CF88B0 /* BlueprintTypographyTokens.swift */,
+			);
+			path = Tokens;
+			sourceTree = "<group>";
+		};
+		D4CE2FFF789A62EFA8188508 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				445BE1C72B98BE6C140F6DEC /* Components */,
+				2D3A717C8334ACFF80D3DF3F /* WarrantyBatchRegisterSheetView.swift */,
+				97F48583551D0058DB83E2A3 /* WarrantyClaimEditorSheetView.swift */,
+				E4A4A09A4FAB01FA46F7E10F /* WarrantyDetailView.swift */,
+				CF32406A471D4C57FD32F431 /* WarrantyEditorSheetView.swift */,
+				91B72030E31D896617A7BDFF /* WarrantyOverviewPageView.swift */,
+				4065E7793B71058303A71A2C /* WarrantyOverviewSectionView.swift */,
+				EFB4B22CA0CC5861C7B19C1B /* WarrantyRuleManagerSheetView.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		D5A4D2B1E047D721AFDA2ECF /* Events */ = {
+			isa = PBXGroup;
+			children = (
+				2F241B96A6944986561CC677 /* HearthDomainEvents.swift */,
+			);
+			path = Events;
+			sourceTree = "<group>";
+		};
+		D872C8492066D197969DC044 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				5F56CA27ED00A95946D36AFA /* BlueprintDocumentSampleGenerator.swift */,
+				860ADC65BAD27DA71411A663 /* BlueprintReportExporter.swift */,
+				80542A91946853FEF2B6A02E /* DocumentVaultCommands.swift */,
+				BE56197B9995A022D9055044 /* DocumentVaultQueryEngine.swift */,
+				AC39836D3CFFE7AF407BC535 /* DocumentVaultSensoryObserver.swift */,
+				22C5663B9B797977063DB049 /* DocumentVaultService.swift */,
+				2A8284762A7FF0F40F37322E /* DocumentVaultValidator.swift */,
+				A141A98073B3F3BC314AFF59 /* HouseholdValuationEngine.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		DBD920FB47B8CC23786DC8B0 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				20F11D8C393927CF3EF1AB77 /* Notifications */,
+				6E84B5F6A887AC7562D3A321 /* Persistence */,
+				81652BCFA26012CEC67FFCB9 /* Sensory */,
+				80104D8B5C31BBED0524354D /* Storage */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		DDEA341A11B4055DE01E692C /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				06DCEC59A2C29C9AFDA73088 /* WarrantyViewModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		DE19EEE5A78AF259A6CAC5FC /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				27EBF818246507B3112230EE /* Components */,
+				2541BEA03CF459D11410B30C /* MaintenanceCheckInSheetView.swift */,
+				78EC24495A40AD46D75A341A /* MaintenancePlanEditorSheetView.swift */,
+				BF648831F087952476939FDA /* MaintenanceRescheduleSheetView.swift */,
+				DE62BFC1EE97E9D7B2636719 /* MaintenanceRootView.swift */,
+				8496D3FD9F1264F3E62C3486 /* MaintenanceTaskDetailView.swift */,
+				15D1DC88C7DE241FFB77E05D /* MaintenanceTemplateEditorSheetView.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		DE419CDF0B302D8CAD9CA5BF /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				651176A4B655F75F845FA8F1 /* Components */,
+				3F05ED82FC29CD1603C285EF /* AssetDetailView.swift */,
+				7F5238AE3B5CD1E3A4983506 /* AssetEditorSheetView.swift */,
+				57C9FA453A8A21DD32E39DD3 /* AssetsLedgerRootView.swift */,
+				3F76635E17C212916415DFF2 /* RoomEditorSheetView.swift */,
+				64074D005A240F70790C3FF2 /* RoomManagerSheetView.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		E2A49999825E1420888AD325 /* Sensory */ = {
+			isa = PBXGroup;
+			children = (
+				E55A24A87840E2412322F6DD /* IAudioFeedbackPool.swift */,
+				167BCB0C26C677F3444E3155 /* IHapticFeedbackStrategy.swift */,
+				C3A2AECC913FCD7AC4401109 /* ISensoryFeedbackCoordinator.swift */,
+			);
+			path = Sensory;
+			sourceTree = "<group>";
+		};
+		E53DB08558E555FE2AF7A3C7 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				06D95FEECDF89DF58B738A03 /* IAssetPhotoStore.swift */,
+				DC1F8C989D41D13CDBB895EB /* IAssetRepository.swift */,
+				8CC443DDB4D69CBDB50D6186 /* IDocumentBinaryStore.swift */,
+				EEF75AFB9822B39FC1B88162 /* IDocumentRepository.swift */,
+				5E04878B090D1EFC61A506BB /* IMaintenanceRepository.swift */,
+				5DC8C004D6736BDA4A338FE0 /* IMaintenanceTemplateRepository.swift */,
+				A6AE8519ECA4835B73454521 /* IRoomRepository.swift */,
+				4F82D68F13D1E506C3A95E06 /* IValuationSnapshotRepository.swift */,
+				3BD5FD6EE79F87C1F6A60BC5 /* IWarrantyRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		F2A64498EEF1687F2403EAEC /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				CE65032165C2DCCA793CB503 /* BlueprintMotionTokens.swift */,
+				6375B501DB2634CAB311E724 /* BlueprintTransitions.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
+		FB7E5C5BF08FD79C546A8064 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				5F3EDDE543274BE2E7EB0F1F /* GlobalSearchFrameworkView.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2D7ABE9138980FC7C7452AB4 /* HearthTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F41D6681308336E792A6FBB /* Build configuration list for PBXNativeTarget "HearthTests" */;
+			buildPhases = (
+				F8FFBC0275DFF585AAF3C5EE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F5CD8A42394C32FBD6674789 /* PBXTargetDependency */,
+			);
+			name = HearthTests;
+			packageProductDependencies = (
+			);
+			productName = HearthTests;
+			productReference = E0CFC3FDE9AFA811C83CAAAA /* HearthTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		771DFB49BF8900C4DDE0614B /* HearthUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9AC653BF05DD52BAAC41216 /* Build configuration list for PBXNativeTarget "HearthUITests" */;
+			buildPhases = (
+				2ED34BD6048F6D61B0CC5260 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				62206016426C50EBBE3453A9 /* PBXTargetDependency */,
+			);
+			name = HearthUITests;
+			packageProductDependencies = (
+			);
+			productName = HearthUITests;
+			productReference = CE31F20DCFEC64585CE6172A /* HearthUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		ABA944F29E0E685433BF1BB9 /* Hearth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8204C17A68C405B89B052CC5 /* Build configuration list for PBXNativeTarget "Hearth" */;
+			buildPhases = (
+				469F61F12DFB42DFB1A49571 /* Sources */,
+				3C0C77A0B65195075472243B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Hearth;
+			packageProductDependencies = (
+			);
+			productName = Hearth;
+			productReference = BBB415D370BC05F3121EA073 /* Hearth.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		74F50A572083448637AD5668 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					771DFB49BF8900C4DDE0614B = {
+						TestTargetID = ABA944F29E0E685433BF1BB9;
+					};
+				};
+			};
+			buildConfigurationList = 5F470BEF57B62126D22B9601 /* Build configuration list for PBXProject "Hearth" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2C706C1AE1689716C72D5A82;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 98F50AE03A1AFB85C69BC3DE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ABA944F29E0E685433BF1BB9 /* Hearth */,
+				2D7ABE9138980FC7C7452AB4 /* HearthTests */,
+				771DFB49BF8900C4DDE0614B /* HearthUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3C0C77A0B65195075472243B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE5550E18C30EA99C41841F9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2ED34BD6048F6D61B0CC5260 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6647203C97048F3A230AF91C /* AssetLedgerFlowUITests.swift in Sources */,
+				054A3639E790FD5578CA0345 /* DocumentVaultFlowUITests.swift in Sources */,
+				CE23F9F97D0915A5D8430B1B /* MaintenanceFlowUITests.swift in Sources */,
+				FC98FE5F82316EBE0EB4FF1B /* OverviewDashboardFlowUITests.swift in Sources */,
+				A608197FE1E90D3AA4980AFC /* ValuationAndExportFlowUITests.swift in Sources */,
+				4E35C0DDEAA18011872BA04E /* WarrantyFlowUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		469F61F12DFB42DFB1A49571 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EE1D802C783830A8C956C41 /* AppBootstrapState.swift in Sources */,
+				21C712968E1986822164C37B /* AppDependencyContainer.swift in Sources */,
+				EFE717454951B1D80416A201 /* AppExperienceState.swift in Sources */,
+				146CCDA798075F367C87F6CE /* ArchitecturalFrameDecorator.swift in Sources */,
+				44A185447FC74E3D54A6B48B /* AssetCategoryTemplateCatalog.swift in Sources */,
+				A6940389785F7CB080EDC166 /* AssetDetailView.swift in Sources */,
+				8F2A25B0185AEE3FFAB5FB9D /* AssetEditorSheetView.swift in Sources */,
+				9C0F36E50106D7BAE1B97A63 /* AssetEntity.swift in Sources */,
+				6AF292AF6C1CEC58811840BB /* AssetInventoryCSVExporter.swift in Sources */,
+				B433598769A2C9A17317CC35 /* AssetLedgerCommands.swift in Sources */,
+				920517B43D689C78062DD5A8 /* AssetLedgerFilterBarView.swift in Sources */,
+				BC3DEFECEF5F797CE285F007 /* AssetLedgerQueryEngine.swift in Sources */,
+				B7E3DECC3A54F4A0FBC381C5 /* AssetLedgerSensoryObserver.swift in Sources */,
+				4804D2943113262FA0144031 /* AssetLedgerService.swift in Sources */,
+				7B45A2C5F6E1831409B715F5 /* AssetLedgerValidator.swift in Sources */,
+				37C0C540D7AC4F4290B89C34 /* AssetLifecycleState.swift in Sources */,
+				821AC855D4801C4AD65D5490 /* AssetPhotoPlateView.swift in Sources */,
+				AFDF0CE7B7E7420FE85EE355 /* AssetPhotoReference.swift in Sources */,
+				966EF1DF1A0BA657EDEF5D1F /* AssetRecord.swift in Sources */,
+				D98DA65AEC64F4814879573E /* AssetValuationExportSectionView.swift in Sources */,
+				82CA3672622AE28E4DD0F2D3 /* AssetValuationSummaryCard.swift in Sources */,
+				D5282C8533DA5F7E0CB95522 /* AssetValuationSummaryService.swift in Sources */,
+				2198873995EE0C432B5BE79D /* AssetWarrantyPanelCard.swift in Sources */,
+				6F3490F52EB3D8C190D64EBA /* AssetsFeatureModule.swift in Sources */,
+				E294233E154B038DA0D6BE18 /* AssetsLedgerRootView.swift in Sources */,
+				BC4EE645F10D8E9D6207D681 /* AssetsLedgerViewModel.swift in Sources */,
+				40B1EB9E94B427CA2346944B /* BlueprintActionSheet.swift in Sources */,
+				9EDDDCF1433414633D7BE575 /* BlueprintAreaTrendChart.swift in Sources */,
+				82F8B72F97C71D6BDB086D31 /* BlueprintBanner.swift in Sources */,
+				4A845854CD93B902AE73ADA0 /* BlueprintCSVPreviewView.swift in Sources */,
+				B4EFCAC45EC2F182AC127B1D /* BlueprintCard.swift in Sources */,
+				99E7EAEE386F3A7ED50BB8C3 /* BlueprintChartPrimitives.swift in Sources */,
+				B934F966783656955CF8B1D0 /* BlueprintColorTokens.swift in Sources */,
+				B86C239167DDBFAEB936E42F /* BlueprintConcentricHealthRings.swift in Sources */,
+				27F3027427695EB37516DD3B /* BlueprintDemoPhotoGenerator.swift in Sources */,
+				096E0EB82970E8EE50B240AA /* BlueprintDepreciationChart.swift in Sources */,
+				D2DDCF35616826AECD297221 /* BlueprintDialog.swift in Sources */,
+				7051DAB36DB17E1CDC9B2383 /* BlueprintDocumentSampleGenerator.swift in Sources */,
+				C16DE098B03F65E71822C9D5 /* BlueprintDonutDistributionChart.swift in Sources */,
+				79E9441DE79E6A30C31F53BC /* BlueprintElevationDecorator.swift in Sources */,
+				0AFEB9B47F623D63E7A75ECF /* BlueprintElevationTokens.swift in Sources */,
+				02C42CF561AE49790291D3D9 /* BlueprintEmptyStateView.swift in Sources */,
+				C296CDEF931B3B0A5F53B01E /* BlueprintErrorStateView.swift in Sources */,
+				7CD6C1848DCCDA2AE7157070 /* BlueprintFormInputs.swift in Sources */,
+				94ACBFC82A5E16BDCB1078EF /* BlueprintGridDecorator.swift in Sources */,
+				857D05A60F982E4EEE9B86AE /* BlueprintIconographyTokens.swift in Sources */,
+				39F917EF89B0EC5023852D27 /* BlueprintListCell.swift in Sources */,
+				BED73A60EC622A9DD8CF7E01 /* BlueprintMotionTokens.swift in Sources */,
+				19240957A75CD362F2410833 /* BlueprintPDFKitView.swift in Sources */,
+				BD9591BE04530A6BF2C06027 /* BlueprintPageHeader.swift in Sources */,
+				539C5BBCCC620A59A91D998F /* BlueprintProgressRing.swift in Sources */,
+				4ACEE835895815714DDF1CB8 /* BlueprintPullToRefreshScrollView.swift in Sources */,
+				C254A4887F76842E8B8AE2E5 /* BlueprintReportExporter.swift in Sources */,
+				364571A0742449C1153DDED1 /* BlueprintRotaryKnob.swift in Sources */,
+				13B9845D5DC8D85D15B16550 /* BlueprintSearchBar.swift in Sources */,
+				F5A325D03AF202155559E2AF /* BlueprintSegmentedControl.swift in Sources */,
+				194CD41FCFEA160733477A6E /* BlueprintSkeletonView.swift in Sources */,
+				C6FDA2392F5F157CCBB8AE9E /* BlueprintSlider.swift in Sources */,
+				D3B0324102FB0B650C639292 /* BlueprintSpacingTokens.swift in Sources */,
+				AA830ABD3F07123D07162708 /* BlueprintStackedBarChart.swift in Sources */,
+				3400799387561894AA718F05 /* BlueprintStepperField.swift in Sources */,
+				C2076570629B35F8321D5F0F /* BlueprintTabBar.swift in Sources */,
+				E0A7CA5759B0978AF305A506 /* BlueprintTagChip.swift in Sources */,
+				40570768E5CB488F7770B5A0 /* BlueprintTextField.swift in Sources */,
+				A9437EE5283D3AFE1421FB7C /* BlueprintThemeRegistry.swift in Sources */,
+				E20CE82C1B65B8ED9F290C9D /* BlueprintToast.swift in Sources */,
+				A01D5D0ADA26041FD3DDFEFE /* BlueprintToggleSwitch.swift in Sources */,
+				6EE450DD3B6774399B5700B4 /* BlueprintTransitions.swift in Sources */,
+				26AD89A382ED8C36FB137707 /* BlueprintTypographyTokens.swift in Sources */,
+				EB274BC46E8FBB625543C471 /* BuiltInMaintenanceTemplateCatalog.swift in Sources */,
+				5FE25C359CCE658BD706E6A1 /* BuiltInThemeFactories.swift in Sources */,
+				46D93461AADEE581FEB8C370 /* ClockAndIDProvider.swift in Sources */,
+				EA1626B8BDCC37FC256FD834 /* CommandDispatcher.swift in Sources */,
+				739DC8326E5978F94710E599 /* DesignSystemShowcaseView.swift in Sources */,
+				706408EDDF5DA68CBFC49888 /* DocumentCaptureComponents.swift in Sources */,
+				F0D9FDFFAC17618D4E0D2405 /* DocumentDetailView.swift in Sources */,
+				66D27A1161192822FB43AF6F /* DocumentEditorSheetView.swift in Sources */,
+				DA0B2F0E4BABA4C0C4C0A914 /* DocumentPersistenceRecord.swift in Sources */,
+				714990D5FC361545FEE98992 /* DocumentRecordEntity.swift in Sources */,
+				46704330E1E4C98EA14D2946 /* DocumentVaultCommands.swift in Sources */,
+				0D52FDC12D7B690143629A2F /* DocumentVaultListSectionView.swift in Sources */,
+				490B5CD39323B85C56143846 /* DocumentVaultQueryEngine.swift in Sources */,
+				5A1019EC0B29652A29F62467 /* DocumentVaultRootView.swift in Sources */,
+				4CFA78CBE3B5D1AB5A61A094 /* DocumentVaultSensoryObserver.swift in Sources */,
+				3BFB4A529CD513973B4E5921 /* DocumentVaultService.swift in Sources */,
+				6640F210552F0E7F6AE6740A /* DocumentVaultValidator.swift in Sources */,
+				C6E142C0947434667421920F /* DocumentVaultViewModel.swift in Sources */,
+				82EB3D61AB9E3DCE5273A1FB /* DomainEventBus.swift in Sources */,
+				C9523D4FD6BDA3C73E322623 /* FeatureModuleRegistry.swift in Sources */,
+				098F97164A34E81F6B1CD987 /* FileSystemAssetPhotoStore.swift in Sources */,
+				DB0555DDFEEAA890B8439724 /* FileSystemDocumentBinaryStore.swift in Sources */,
+				C024F322F7FEF56DB468AFF5 /* GlobalSearchEngine.swift in Sources */,
+				B9793480FFFBAE5D9B08E56E /* GlobalSearchFrameworkView.swift in Sources */,
+				591E0FCA862B770EE4F16DE2 /* HapticStrategyFamily.swift in Sources */,
+				1E1F1A0D9B87215DA10F9BA4 /* HearthApp.swift in Sources */,
+				A63C5B03C9AE821876D622A3 /* HearthDeepLink.swift in Sources */,
+				DEE00248BAB8CBD3806B8CE9 /* HearthDomainEvents.swift in Sources */,
+				5430A8F27A7C9EC14B65B4D9 /* HearthError.swift in Sources */,
+				0F7E2186860BF5CAE2173003 /* HouseholdSnapshotProjector.swift in Sources */,
+				A8B5B394FA6B5284DBE9197E /* HouseholdValuationEngine.swift in Sources */,
+				9F6626403862B36E99F9EC9A /* IAssetPhotoStore.swift in Sources */,
+				32D69965946D49671FA6D6EF /* IAssetRepository.swift in Sources */,
+				711E665F5AB771DAB68006DB /* IAudioFeedbackPool.swift in Sources */,
+				C60698C524D30D71E79A59C1 /* IBlueprintThemeFactory.swift in Sources */,
+				5532E0BD5F97DD11C63D9746 /* IDepreciationStrategy.swift in Sources */,
+				A4D7311159FE30DA2E30F302 /* IDocumentBinaryStore.swift in Sources */,
+				071085BAF4A03D4D422050DE /* IDocumentNotificationScheduler.swift in Sources */,
+				5CCFA9C3884CB7D65BCF84DC /* IDocumentRepository.swift in Sources */,
+				1ADCDF87B681E32B2B903C61 /* IDomainEvent.swift in Sources */,
+				90F3754778CF26C6186959D9 /* IHapticFeedbackStrategy.swift in Sources */,
+				29911EBEBA2DE78E698B56CD /* IHearthCommand.swift in Sources */,
+				5814AC42E323EA555175E3D9 /* IMaintenanceNotificationScheduler.swift in Sources */,
+				C1E697D4A0CEB102020160AD /* IMaintenanceRecurrenceStrategy.swift in Sources */,
+				223F3539ED3BE8AF5F553074 /* IMaintenanceRepository.swift in Sources */,
+				34B949BA7E2C1078EF58664E /* IMaintenanceTemplateRepository.swift in Sources */,
+				F83557678E1D9AC1D80720E8 /* IRoomRepository.swift in Sources */,
+				484920EFACB156CDB64A2A89 /* ISensoryFeedbackCoordinator.swift in Sources */,
+				67F49C13D5A39D5933EF47A0 /* IStateMachine.swift in Sources */,
+				CB8C120DF197382AC6D49E2C /* IValuationPolicyStrategy.swift in Sources */,
+				DCD561393464DFFEAE67105A /* IValuationSnapshotRepository.swift in Sources */,
+				315661BB7B7D4B6EC59AFD54 /* IViewDecorator.swift in Sources */,
+				FED8EEC824DA64E0805F6C62 /* IWarrantyEvaluationStrategy.swift in Sources */,
+				A662E345A18704DC994AA815 /* IWarrantyNotificationScheduler.swift in Sources */,
+				30A49ACBBE0E6B46BBD76020 /* IWarrantyRepository.swift in Sources */,
+				473716D163BB99358A12054A /* IndustrialBlueprintThemeFactory.swift in Sources */,
+				975579197CFCE9F1E300D8FC /* IosHapticFeedbackStrategy.swift in Sources */,
+				CC9EB17C1B0CC59A653F8D20 /* LowLatencySynthesizedAudioPool.swift in Sources */,
+				EB65BE970F554F05FF547737 /* MaintenanceBlueprintCalendarCard.swift in Sources */,
+				07DACF74978D2B8F7834FD89 /* MaintenanceCheckInSheetView.swift in Sources */,
+				A0F07D3DA126D56FC46041CA /* MaintenanceCommands.swift in Sources */,
+				5456572A7D88C73B97D326D1 /* MaintenanceFeatureModule.swift in Sources */,
+				67CD61843574862FDA192850 /* MaintenanceLogEntity.swift in Sources */,
+				97F001A341FC590D7F007EC8 /* MaintenanceLogRecord.swift in Sources */,
+				BE3B01A1C44FEC4F30F0C686 /* MaintenanceNotificationBannerCard.swift in Sources */,
+				F116759516891A5537424D0D /* MaintenancePlanEditorSheetView.swift in Sources */,
+				9D75469A388F4663C0A289B1 /* MaintenancePlanService.swift in Sources */,
+				EE329C04EC8AC8E3AE18E24A /* MaintenanceQueryEngine.swift in Sources */,
+				DCFC936F1DB70930872C1030 /* MaintenanceRescheduleSheetView.swift in Sources */,
+				358696692DFACB1435AD01FB /* MaintenanceRootView.swift in Sources */,
+				BABC0B6CCC602E3719DCEC32 /* MaintenanceScheduleEngine.swift in Sources */,
+				FD7E8A70D9B0DE5EFB40F793 /* MaintenanceSensoryObserver.swift in Sources */,
+				3A920ED98842391E08E1F576 /* MaintenanceTaskDetailView.swift in Sources */,
+				28FC3DCA6EF3A6E1B789855C /* MaintenanceTaskEntity.swift in Sources */,
+				9531BC6BECEFD7484BAAD72F /* MaintenanceTaskRecord.swift in Sources */,
+				0BE34E0A1269583D5AC3B1E5 /* MaintenanceTaskState.swift in Sources */,
+				A9AFBDA562459CCFC0DB483D /* MaintenanceTemplateEditorSheetView.swift in Sources */,
+				C37BE9775BFD74690655FD9B /* MaintenanceTemplateEntity.swift in Sources */,
+				79809F974A87041A7EE5E7BE /* MaintenanceTemplateLibrarySection.swift in Sources */,
+				6CF1A3D89996CDE80E6C0539 /* MaintenanceTemplateRecord.swift in Sources */,
+				13906AD73D65AF7CDA15D71D /* MaintenanceValidator.swift in Sources */,
+				9EC1DE1103D673A3B6DDCF5C /* MaintenanceViewModel.swift in Sources */,
+				B8FE39FB89C58F66B53EAA59 /* MechanicalWaveformSynthesizer.swift in Sources */,
+				2250C9AF84192E57189A981B /* MetricReadout.swift in Sources */,
+				D5CF0BFCEC9E8DC4F4823434 /* MonetaryAmount.swift in Sources */,
+				7B06AC1088FA838AE578C5C0 /* MultiPageDocumentBrowserView.swift in Sources */,
+				7128B0C4725E9D194ADA20DA /* OnboardingFlowView.swift in Sources */,
+				935EBF40BC4E1F0BAD236DE2 /* OverviewDashboardModels.swift in Sources */,
+				C441C6D4F0E5FE7CAD152676 /* OverviewDashboardViewModel.swift in Sources */,
+				54F42202DB620C5AABDFADDF /* OverviewDistributionInsightCardView.swift in Sources */,
+				B87B26ACFB8F77A1BD536145 /* OverviewEmptyOnboardingView.swift in Sources */,
+				86F25D3A1ACFBA09CD621E3D /* OverviewEventRefreshObserver.swift in Sources */,
+				D401F5150A23A1D36EFBEDBD /* OverviewExpenseInsightCardView.swift in Sources */,
+				9DA398575C28E0CA4A928A1B /* OverviewFeatureModule.swift in Sources */,
+				7D0E93B7DDEE5AC0F2B09FF0 /* OverviewHealthCardView.swift in Sources */,
+				F1163DF6DEB90B7135A419F6 /* OverviewQueryEngine.swift in Sources */,
+				E6231C59CEB9FCA63F93C116 /* OverviewQueryService.swift in Sources */,
+				0CC57FEE493FF70448F77CF0 /* OverviewShellView.swift in Sources */,
+				05C6B79FC8169E787366CD09 /* OverviewTodoFeedCardView.swift in Sources */,
+				142176C54256F7A636B4650E /* OverviewTrendInsightCardView.swift in Sources */,
+				15740EA92209A2C1D1C86D62 /* OverviewValuationCardView.swift in Sources */,
+				A134610FB0D7EAF12EFF7904 /* PersistenceRecordMappers.swift in Sources */,
+				FFFF4B34E8DAF5E52512AECB /* ProfileFeatureModule.swift in Sources */,
+				9285809482B82EECA10573AA /* RoomEditorSheetView.swift in Sources */,
+				FF6F7A67C85B1D31331D5800 /* RoomEntity.swift in Sources */,
+				0B75C4924B7579D1C51F53AE /* RoomHierarchyPolicy.swift in Sources */,
+				CB7E58F0A796D394C43790B6 /* RoomManagerSheetView.swift in Sources */,
+				0163CFD7D498BFEC5C0BC8D9 /* RoomRecord.swift in Sources */,
+				3AEA2B2AD0EFA4F5AAB0B7B4 /* RoomSectionCardView.swift in Sources */,
+				C0E44B17F827F2DC793929A7 /* RootShellView.swift in Sources */,
+				DD73799DD91E266C4280B329 /* SampleDataSeeder.swift in Sources */,
+				260EF71C9852215088394764 /* SampleHouseholdCatalog.swift in Sources */,
+				A3A95F7CF42774128575DC6C /* SensoryCoordinatorHapticAdapter.swift in Sources */,
+				11EE805866C18B088F1FD181 /* SettingsFrameworkView.swift in Sources */,
+				A4CECEAC5EAF26BA51AE3C29 /* SwiftDataAssetRepository.swift in Sources */,
+				B2D30FAC440E61478419B04C /* SwiftDataDocumentRepository.swift in Sources */,
+				AE4C9EF862166D2ADF19B4B6 /* SwiftDataMaintenanceRepository.swift in Sources */,
+				542D04D10795574BFDD5C088 /* SwiftDataMaintenanceTemplateRepository.swift in Sources */,
+				87D3F2D21C835B2BAF7B9BDE /* SwiftDataRoomRepository.swift in Sources */,
+				194F5D7CEC5B39D1DB72CB32 /* SwiftDataStack.swift in Sources */,
+				7ABCE74E06CC780F01A0E50F /* SwiftDataValuationSnapshotRepository.swift in Sources */,
+				E4E528F9F241A49E6D9E038C /* SwiftDataWarrantyRepository.swift in Sources */,
+				80A8F45EB5B26ACA71827310 /* TactileActionButton.swift in Sources */,
+				0AEC1AC82DC764A96F5246EE /* TechnicalBadge.swift in Sources */,
+				A7A9666FBA7C351B772E96A4 /* ThemeEnvironment.swift in Sources */,
+				42AA97D858816A74175A1977 /* ThemeStore.swift in Sources */,
+				574FE466ECB6C1FC947D07C9 /* UserNotificationDocumentScheduler.swift in Sources */,
+				25743F2EC62518E2217BE68E /* UserNotificationMaintenanceScheduler.swift in Sources */,
+				3FCE4B6ADCEFD3252EAED357 /* UserNotificationWarrantyScheduler.swift in Sources */,
+				2C6C1DE6966568865DE8A5B5 /* ValuationExportStudioSheetView.swift in Sources */,
+				D749A26F39B851E759BC7038 /* ValuationExportStudioViewModel.swift in Sources */,
+				CD8431778A6844079DBCEBF6 /* ValuationExportWorkflowState.swift in Sources */,
+				CE65D3CFEC033DD11C8D9710 /* ValuationSnapshotEntity.swift in Sources */,
+				D85A3F1BE6E9D4049B349E33 /* ValuationSnapshotRecord.swift in Sources */,
+				F718FDA475B490F062EBAAE4 /* ValuationSnapshotService.swift in Sources */,
+				EA3E2381995DE3FFD6AA204E /* ValuationTrendChartCard.swift in Sources */,
+				72ED0229A8CBDDA6BD4CFF66 /* WarmPaperGrainDecorator.swift in Sources */,
+				DC2C0287E2C0A6CBBECB8351 /* WarrantyBatchRegisterSheetView.swift in Sources */,
+				6DE231D13A5120973C0B14FF /* WarrantyClaimEditorSheetView.swift in Sources */,
+				32390ECA061D049753D847A6 /* WarrantyCommands.swift in Sources */,
+				C00A4F64867BC6D73F7D9241 /* WarrantyCoverageState.swift in Sources */,
+				78111143EB656263481DC488 /* WarrantyDetailView.swift in Sources */,
+				4FC95D09114FBE5C46D6A340 /* WarrantyEditorSheetView.swift in Sources */,
+				4EC48A8C7E5C3A6D9467C732 /* WarrantyNotificationBannerCard.swift in Sources */,
+				812E851EA2558A40212BE345 /* WarrantyOverviewPageView.swift in Sources */,
+				4142122AF3E4B95D9CA50F5A /* WarrantyOverviewSectionView.swift in Sources */,
+				3A491CCE189930EEEA5D874A /* WarrantyPersistenceRecord.swift in Sources */,
+				1585767E38767928CB47947A /* WarrantyProofPhotoPlateView.swift in Sources */,
+				F1F85EB1FD0C92B0BA1D7F17 /* WarrantyQueryEngine.swift in Sources */,
+				27E46FD6D120926722EA43C2 /* WarrantyRecordEntity.swift in Sources */,
+				36096AD2EEFD30405C6758A2 /* WarrantyRuleEngine.swift in Sources */,
+				A51A19439A4E62A6F4D8865D /* WarrantyRuleManagerSheetView.swift in Sources */,
+				17954A527E4FA5BA001BBB83 /* WarrantySensoryObserver.swift in Sources */,
+				EA822ED03CD15B3973C8F96D /* WarrantySummaryDashboardCard.swift in Sources */,
+				291755C33C4B421C48953B72 /* WarrantyTrackingService.swift in Sources */,
+				2AF6952A6AF71F8A90A23B10 /* WarrantyValidator.swift in Sources */,
+				76D2C3B30C657C82F63C135C /* WarrantyViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F8FFBC0275DFF585AAF3C5EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45DFA5DE7648E0CE60C1FDE6 /* ArchitectureSkeletonTests.swift in Sources */,
+				A11FFABCB828F3649D623EA6 /* AssetsLedgerTests.swift in Sources */,
+				416A88446EC502700051AA97 /* DesignSystemAndShellTests.swift in Sources */,
+				D56A8850BB6F2C1128DE8879 /* DocumentVaultAndValuationTests.swift in Sources */,
+				6E210D106288DAAEE94BFDA7 /* MaintenanceModuleTests.swift in Sources */,
+				EF2ED7E05E4F6AE7AF43A077 /* OverviewDashboardTests.swift in Sources */,
+				B60F7244E95C56CA7F6FB332 /* ValuationAndExportTests.swift in Sources */,
+				96C7985DDFDB043732BF62E7 /* WarrantyModuleTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		62206016426C50EBBE3453A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ABA944F29E0E685433BF1BB9 /* Hearth */;
+			targetProxy = 5A2AE6BA8EC7F55E265EA1DB /* PBXContainerItemProxy */;
+		};
+		F5CD8A42394C32FBD6674789 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ABA944F29E0E685433BF1BB9 /* Hearth */;
+			targetProxy = E2210246BE19180541DD01B1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		142F4705846FDB92E3A2F49E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearth.home.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hearth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hearth";
+			};
+			name = Debug;
+		};
+		2CBDA84443F610182FF64B25 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearth.home.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hearth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hearth";
+			};
+			name = Release;
+		};
+		3DDC6F82367E3F1635F2BBCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Hearth/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearth.home.app;
+				PRODUCT_NAME = Hearth;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		679453576A5ED1D4896046C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C63447FAA2EF932761EBE489 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearth.home.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hearth;
+			};
+			name = Release;
+		};
+		CB0D357C3A4A40A601B7A22F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D7D97D51B930E90AA5883092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearth.home.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hearth;
+			};
+			name = Debug;
+		};
+		DB6A562CD0B94DB812075DB8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Hearth/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearth.home.app;
+				PRODUCT_NAME = Hearth;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5F41D6681308336E792A6FBB /* Build configuration list for PBXNativeTarget "HearthTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				142F4705846FDB92E3A2F49E /* Debug */,
+				2CBDA84443F610182FF64B25 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5F470BEF57B62126D22B9601 /* Build configuration list for PBXProject "Hearth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB0D357C3A4A40A601B7A22F /* Debug */,
+				679453576A5ED1D4896046C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8204C17A68C405B89B052CC5 /* Build configuration list for PBXNativeTarget "Hearth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB6A562CD0B94DB812075DB8 /* Debug */,
+				3DDC6F82367E3F1635F2BBCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F9AC653BF05DD52BAAC41216 /* Build configuration list for PBXNativeTarget "HearthUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7D97D51B930E90AA5883092 /* Debug */,
+				C63447FAA2EF932761EBE489 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 74F50A572083448637AD5668 /* Project object */;
+}
